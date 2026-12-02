@@ -25,5 +25,4 @@ Mục tiêu: thực hành CSS và áp dụng vào giao diện TMĐT.
 
 ## Truy cập
 Mở index.html hoặc truy cập GitHub Pages sau khi triển khai: https://miunguyen1799-cell.github.io/ecommerce-ui-improvement/CSS-CoBan/
-
 Bài 4.10 dùng sprite ở bước cuối vì ZIP không có share.png. Bài 4.12 dùng HTTPS để tránh mixed content.
