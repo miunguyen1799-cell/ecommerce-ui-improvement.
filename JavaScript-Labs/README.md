@@ -1,7 +1,7 @@
 # Fundamentals of Web Development, 2nd Edition
-### Chapter 8 [JavaScript 1: Language Foundations], Lab
+### Chapter 10 [JavaScript 3: jQuery], Lab
 
 What You Will Learn
-* Linking JavaScript into your HTML files
-* The basics of JavaScript syntax
-* Working with functions and events
+* Extending JavaScript using jQuery
+* Manipulating the DOM and handling events using jQuery
+* Making asynchronous requests in JavaScript using jQuery
