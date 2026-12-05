@@ -1,0 +1,11 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercise 8.5 — Using the Browser Console</title><link rel="stylesheet" href="css/lab08-custom.css"></head><body><main><nav><a href="index.html">← Trang chủ</a><a href="lab08-exercise01.html">Bài 8.1</a><a href="lab08-walkthrough02.html">Bài 8.2</a><a href="lab08-exercise03.html">Bài 8.3</a><a href="lab08-exercise04.html">Bài 8.4</a><a href="lab08-exercise05.html">Bài 8.5</a><a href="lab08-walkthrough06.html">Bài 8.6 →</a></nav><header><small>JAVASCRIPT 1 · EXERCISE 8.5</small><h1>Using the Browser Console</h1><p>Nguyễn Thị Xuân Mai · MSSV 882020349</p></header><section class="panel"><h2>Mục tiêu và yêu cầu</h2><p>Dùng DevTools Console quan sát biến, log, warning, error và thử lỗi ReferenceError theo hướng dẫn PDF.</p></section><section class="panel"><h2>Kết quả thực hành</h2><div class="demo"><script src="js/hello.js"></script><p><button type="button" id="console-test">Ghi log / warning / error</button> <button type="button" id="error-test">Thử lỗi doccumment</button></p><p id="console-feedback" aria-live="polite">Nhấn F12 → Console rồi chọn nút để kiểm tra.</p><script>
+document.getElementById("console-test").addEventListener("click",function(){
+console.log("script within the <head> element");
+console.warn("oh no this is a warning");
+console.error("panic!! error!!");
+document.getElementById("console-feedback").textContent="Đã gửi 3 thông điệp vào Console (F12).";
+});
+document.getElementById("error-test").addEventListener("click",function(){
+try{doccumment.write("this text was written from JS");}catch(e){console.error(e);document.getElementById("console-feedback").textContent=e.name+": "+e.message+" — xem Console để biết lỗi.";}
+});
+</script></div></section><section class="panel"><h2>Nhận xét</h2><p>Em sử dụng Console để quan sát giá trị count = 2, thử lệnh var temp = count * 7 để nhận 14, và phát hiện lỗi gõ sai doccumment. Sau khi nhận diện lỗi, em khôi phục document đúng để trang chạy bình thường.</p></section><footer>Lab 08 · Nguyễn Thị Xuân Mai · <a href="index.html">Quay lại danh sách bài tập</a></footer></main></body></html>
