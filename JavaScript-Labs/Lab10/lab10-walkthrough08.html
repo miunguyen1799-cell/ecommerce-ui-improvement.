@@ -6,7 +6,7 @@
     <link rel="stylesheet" href="css/effects.css">
     
     <script src="js/jquery-3.1.1.min.js"></script>    
-    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough08.js"></script>      
+    <script src="js/lab10-walkthrough08.js?v=20261206-animatefix"></script>      
     
 </head>
 <body >
@@ -16,6 +16,35 @@
     <div id="box"></div>  
 </main>
        
+<script>
+/* Independent fallback for the exercise page if the external JS file cannot load. */
+window.addEventListener("load", function () {
+    if (window.lab10Exercise08Bound) return;
+    var button=document.querySelector("#commandLine button");
+    var box=document.getElementById("box");
+    if (!button || !box) return;
+    window.lab10Exercise08Bound=true;
+    button.addEventListener("click", function () {
+        box.getAnimations().forEach(function (a) { a.cancel(); });
+        box.style.left="38px"; box.style.top="95px";
+        box.style.height="150px"; box.style.opacity="0.4";
+        var steps=[
+            [{left:"38px",height:"150px",opacity:0.4},{left:"495px",height:"50px",opacity:1},700],
+            [{top:"95px",opacity:1},{top:"400px",opacity:0.2},700],
+            [{height:"50px"},{height:"200px"},2000]
+        ];
+        async function run() {
+            for (var i=0;i<steps.length;i++) {
+                var s=steps[i], anim=box.animate([s[0],s[1]],{duration:s[2],easing:"ease",fill:"forwards"});
+                await anim.finished;
+                Object.keys(s[1]).forEach(function (k) { box.style[k]=s[1][k]; });
+                anim.cancel();
+            }
+        }
+        run();
+    });
+});
+</script>
 </body>
   
     
