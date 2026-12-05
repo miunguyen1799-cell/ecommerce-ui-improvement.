@@ -6,8 +6,38 @@
     <link rel="stylesheet" href="css/lab10.css">
     
     <script src="js/jquery-3.1.1.min.js"></script>    
-    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough05.js"></script>      
+    <script type="text/javascript" src="js/lab10-walkthrough05.js?v=20261206-imagefix"></script>
+<script>
+/* Fallback runs only if the external script did not insert the image. */
+(function () {
+    function ensureImage() {
+        var panel = document.querySelector(".panel");
+        if (panel && !panel.querySelector("img.lab10-artwork")) {
+            var img = document.createElement("img");
+            img.src = "images/art/thumbs/13030.jpg";
+            img.alt = "Artwork 13030";
+            img.className = "lab10-artwork";
+            panel.appendChild(img);
+        }
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ensureImage);
+    else ensureImage();
+})();
+</script>      
     
+    <style>
+      /* Keep the original panel; make the inserted thumbnail clearly visible. */
+      .panel { position: relative; box-sizing: border-box; }
+      .panel .lab10-artwork {
+          display: block;
+          position: absolute;
+          right: 5px;
+          bottom: 12px;
+          width: 85px;
+          height: 85px;
+          object-fit: cover;
+      }
+    </style>
 </head>
 <body >
 
