@@ -16,6 +16,28 @@
        
 </body>
 
-<script type="text/javascript" language="javascript" src="js/lab10-walkthrough04.js"></script>    
+<script type="text/javascript" src="js/lab10-walkthrough04.js?v=20261206-eventfix"></script>
+<script>
+/* Last-resort inline fallback for Exercise 10.4 */
+if (!window.lab10Exercise04Initialized) {
+    (function () {
+        var panel = document.querySelector(".panel");
+        var message = document.getElementById("message");
+        if (!panel || !message) return;
+        window.lab10Exercise04Initialized = true;
+        var moving = true;
+        panel.addEventListener("mousemove", function (event) {
+            if (moving) message.textContent = "x=" + event.pageX + " y=" + event.pageY;
+        });
+        panel.addEventListener("mouseleave", function () {
+            message.textContent = "goodbye!";
+        });
+        panel.addEventListener("click", function () {
+            message.textContent = "stopped move reporting";
+            moving = false;
+        });
+    })();
+}
+</script>    
     
 </html>
