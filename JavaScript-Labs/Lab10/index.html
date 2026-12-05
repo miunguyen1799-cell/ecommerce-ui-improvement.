@@ -1,0 +1,34 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab 10 | jQuery</title><script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<style>*{box-sizing:border-box}body{font:16px/1.6 system-ui,sans-serif;background:#f8f7fd;color:#26314d;margin:0}header{background:#1b294c;color:#fff;padding:20px max(20px,calc((100vw - 1050px)/2));display:flex;justify-content:space-between;flex-wrap:wrap}a{color:inherit}main{max-width:1050px;margin:34px auto;padding:0 20px}.hero{border-radius:22px;padding:28px;background:linear-gradient(120deg,#eae6ff,#e7f4ff)}h1{font-size:clamp(2rem,4vw,3rem);margin:5px 0}h2{font-size:1.15rem;margin:0 0 10px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}.card{background:white;border:1px solid #e8e4f4;border-radius:19px;padding:22px}.n{font-size:.76rem;color:#6450c0;font-weight:800;letter-spacing:.12em}button{padding:9px 14px;background:#6b59d4;border:0;border-radius:9px;color:white;font:inherit;cursor:pointer;margin:4px}input,textarea{padding:8px;border-radius:8px;border:1px solid #b8b7cd;max-width:100%;margin:4px}.out{min-height:40px;background:#f4f3fa;padding:12px;border-radius:10px;margin-top:12px;white-space:pre-wrap;overflow-wrap:anywhere}.sample{border-radius:10px;background:#ded9ff;padding:12px;margin:8px 0;display:inline-block}.warning{color:#a12a52}.hidden{display:none}@media(max-width:680px){.grid{grid-template-columns:1fr}}</style></head><body>
+<header><a href="../">← Trang chủ JavaScript Labs</a><strong>Lab 10 · jQuery</strong></header><main><section class="hero"><small>JAVASCRIPT 03</small><h1>jQuery · 10 bài thực hành</h1><p>Minh họa bộ chọn, sự kiện, thêm phần tử, hiệu ứng và thao tác bất đồng bộ. Một số bài cần kết nối Internet để tải jQuery hoặc nguồn JSON công khai.</p><p>Nguyễn Thị Xuân Mai · 88242020349</p><div id="jqueryStatus" class="out">Đang kiểm tra thư viện jQuery...</div></section><div class="grid">
+<section class="card"><div class="n">EXERCISE 10.1</div><h2>Set up jQuery</h2><p>Tải thư viện jQuery từ CDN và kiểm tra phiên bản.</p><button data-run="1">Kiểm tra</button><div id="r1" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.2</div><h2>Basic Selectors</h2><input id="basicInput" value="Thông điệp ban đầu"><button data-run="2">Chọn bằng #id</button><div id="r2" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.3</div><h2>Advanced Selectors</h2><p><input type="password" id="secret" placeholder="Password field"> <input type="text" placeholder="Text field"></p><button data-run="3">Chọn :password</button><div id="r3" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.4</div><h2>Event Listeners</h2><button id="eventBtn">Nhấn / hover</button><div id="r4" class="out">Thử click hoặc di chuột lên nút.</div></section>
+<section class="card"><div class="n">EXERCISE 10.5</div><h2>Inserting Elements</h2><div id="list" class="out">Danh sách động</div><button data-run="5">Thêm sản phẩm</button><div id="r5" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.6</div><h2>Simple Animation</h2><div id="anim6" class="sample">Fade in / Fade out</div><br><button data-run="6">Chạy hiệu ứng</button><div id="r6" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.7</div><h2>More Animation</h2><div id="anim7" class="sample">Slide up / Slide down</div><br><button data-run="7">Chạy hiệu ứng</button><div id="r7" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.8</div><h2>Complex Animation</h2><div id="anim8" class="sample" style="position:relative">Chuyển động</div><br><button data-run="8">Chạy hiệu ứng</button><div id="r8" class="out">Sẵn sàng.</div></section>
+<section class="card"><div class="n">EXERCISE 10.9</div><h2>GET Requests</h2><p>Dùng AJAX GET để tải dữ liệu JSON công khai.</p><button data-run="9">Gửi GET</button><div id="r9" class="out">Nguồn: jsonplaceholder.typicode.com</div></section>
+<section class="card"><div class="n">EXERCISE 10.10</div><h2>jqXHR Handling</h2><p>Xử lý bất đồng bộ với <code>.done()</code>, <code>.fail()</code> và <code>.always()</code>.</p><button data-run="10">Gửi yêu cầu</button><div id="r10" class="out">Sẵn sàng.</div></section>
+</div><section class="hero"><h2>Ghi chú học tập</h2><p>Em được thực hành cách jQuery rút gọn cú pháp chọn phần tử và xử lý sự kiện, tạo hiệu ứng trong giao diện và lấy dữ liệu bất đồng bộ. Những kỹ thuật này có thể ứng dụng vào việc cập nhật sản phẩm, tìm kiếm và cải thiện trải nghiệm mua hàng.</p><small>Bản này là minh họa tương tác cho từng chủ đề; cần đối chiếu chi tiết với walkthrough gốc trong PDF.</small></section></main>
+<script>
+(function(){
+const status=document.getElementById('jqueryStatus');
+if(!window.jQuery){status.textContent='Chưa tải được jQuery từ CDN. Hãy kết nối Internet rồi tải lại trang.';status.classList.add('warning');return}
+const $=window.jQuery;status.textContent='Đã tải jQuery phiên bản '+$.fn.jquery+' thành công.';
+let counter=0;
+$('#eventBtn').on('click',function(){$('#r4').text('Đã nhận sự kiện click lúc '+new Date().toLocaleTimeString('vi-VN'))}).on('mouseenter',function(){$('#r4').text('Sự kiện mouseenter: con trỏ đi vào nút.')});
+$('[data-run]').on('click',function(){const n=Number($(this).attr('data-run'));switch(n){
+case 1:$('#r1').text('jQuery version: '+$.fn.jquery);break;
+case 2:$('#basicInput').val('Được thay đổi bằng jQuery!');$('#r2').text('Giá trị hiện tại: '+$('#basicInput').val());break;
+case 3:$(':password').css('background-color','#fff3a5');$('#r3').text('Đã chọn '+$(':password').length+' trường mật khẩu.');break;
+case 5:$('#list').append($('<p>').text('Sản phẩm '+(++counter)));$('#r5').text('Đã thêm '+counter+' sản phẩm bằng append().');break;
+case 6:$('#anim6').stop(true,true).fadeOut(350).fadeIn(450);$('#r6').text('Đã chạy fadeOut → fadeIn.');break;
+case 7:$('#anim7').stop(true,true).slideUp(350).slideDown(450);$('#r7').text('Đã chạy slideUp → slideDown.');break;
+case 8:$('#anim8').stop(true,true).animate({left:'35px',opacity:.4},350).animate({left:'0px',opacity:1},450);$('#r8').text('Đã chạy chuỗi animate().');break;
+case 9:$('#r9').text('Đang tải...');$.get('https://jsonplaceholder.typicode.com/todos/1').done(function(data){$('#r9').text(JSON.stringify(data,null,2))}).fail(function(xhr,status){$('#r9').text('Không tải được JSON: '+status+' (cần Internet).')});break;
+case 10:$('#r10').text('Đang xử lý jqXHR...');$.ajax({url:'https://jsonplaceholder.typicode.com/posts/1',method:'GET',dataType:'json'}).done(function(data){$('#r10').text('done(): '+data.title)}).fail(function(xhr,status){$('#r10').text('fail(): '+status+' (cần Internet).')}).always(function(){console.log('always(): AJAX request completed')});break;
+}});
+})();
+</script></body></html>
