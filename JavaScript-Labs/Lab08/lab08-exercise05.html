@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 8.5 – Using the Browser Console</title>
+  <link rel="stylesheet" href="../css/lab08.css">
+  <style>
+    body { margin: 8px; background: white; color: black; font: 18px "Times New Roman", Times, serif; }
+    header h1 { font-size: 2em; margin: 34px 0 28px; }
+    .movingDiv {
+      box-sizing: border-box;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      position: static;
+      width: 136px;
+      height: 88px;
+      margin: 0 8px 0 10px;
+      padding: 4px 6px;
+      border: 1px solid black;
+      line-height: normal;
+      vertical-align: top;
+      white-space: nowrap;
+    }
+    footer { margin-top: 24px; }
+    footer em { color: red; font-style: italic; }
+  </style>
+  <script src="js/console-demo.js"></script>
+</head>
+<body>
+<script type="text/javascript" src="js/hello.js"></script>
+<noscript>This text only shown if JS is turned off</noscript>
+<header><h1>Many DIVs to illustrate</h1></header>
+<div class="movingDiv" id="div1">This is div 1</div>
+<div class="movingDiv" id="div2">This is div 2</div>
+<div class="movingDiv" id="div3">This is div 3</div>
+<div class="movingDiv" id="div4">This is div 4</div>
+<div class="movingDiv" id="div5">This is div 5</div>
+<div class="movingDiv" id="div6">This is div 6</div>
+<footer><p><em>Copyright &copy; 2015</em></p></footer>
+<section aria-labelledby="console-title" style="max-width:830px;margin-top:34px;padding:16px;border:1px solid #ccc;background:#fafafa;font:16px/1.5 Arial,sans-serif">
+  <h2 id="console-title" style="font-size:21px;margin:0 0 8px">Exercise 8.5 — Using the Browser Console</h2>
+  <p>Em mở <strong>F12 → Console</strong> để quan sát ba thông báo <code>console.log()</code>, <code>console.warn()</code> và <code>console.error()</code> vừa chạy khi tải trang.</p>
+  <p><button type="button" id="trigger-error" style="padding:9px 13px;cursor:pointer">Thử lỗi doccumment.write()</button> — Sau khi nhấn, xem <strong>ReferenceError: doccumment is not defined</strong> trong Console. Đây là lỗi cố ý để thực hành sửa lỗi.</p>
+  <p>Tiếp theo, nhập lần lượt các lệnh sau trực tiếp trong Console:</p>
+  <pre style="overflow:auto;background:#f0f0f0;padding:12px">count
+output
+var temp = count * 7;
+temp</pre>
+  <p>Kết quả dự kiến: <strong>count = 2</strong>, <strong>output = "&lt;br&gt;Count = 2"</strong>, <strong>temp = 14</strong>. Khi gõ <code>var temp = ...</code>, Console thường trả về <code>undefined</code> vì câu lệnh khai báo không trả về giá trị.</p>
+  <p>Qua bài này, em biết cách dùng Console để kiểm tra biến và phát hiện lỗi. Khi sửa <code>doccumment</code> thành <code>document</code>, lỗi ReferenceError sẽ không còn.</p>
+</section>
+</body>
+</html>
