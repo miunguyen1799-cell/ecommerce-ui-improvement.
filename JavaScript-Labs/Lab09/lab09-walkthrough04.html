@@ -4,6 +4,16 @@
     <meta charset="utf-8"/>  
     <title>Lab 9</title>
     <link rel="stylesheet" href="css/lab09.css">
+    <style>
+      /* Hiệu ứng riêng Exercise 9.4, không thay đổi CSS các bài khác */
+      #mainImage { max-width: 100%; height: auto; }
+      #mainImage.makeItGray { filter: grayscale(100%); transition: filter 1.5s ease; }
+      #mainImage.makeItNormal { filter: none; transition: filter 1.5s ease; }
+      #content { opacity: 1; transition: opacity 1s ease; }
+      #content.makeItDisappear { opacity: 0; transition: opacity 1s ease; }
+      #content.makeItNormal { opacity: 1; transition: opacity 1s ease; }
+    </style>
+
 </head>
 <body>
 
