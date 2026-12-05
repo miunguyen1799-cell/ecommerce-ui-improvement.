@@ -1,4 +1,4 @@
-# AI_USAGE.md – Nhật ký sử dụng AI cho JavaScript Labs 08, 09, 10
+# readme.md – Nhật ký sử dụng AI cho JavaScript Labs 08, 09, 10
 
 ## 1. Thông tin bài thực hành
 
