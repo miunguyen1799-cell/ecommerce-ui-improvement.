@@ -1,37 +1,54 @@
 # JavaScript Labs — Nguyễn Thị Xuân Mai
 
-**Sinh viên:** Nguyễn Thị Xuân Mai  
+**Họ tên:** Nguyễn Thị Xuân Mai  
 **MSSV:** 88242020349  
-**Lớp học phần:** 26C3INF50902701  
-
-## Giới thiệu
-Bài thực hành JavaScript theo học liệu *Fundamentals of Web Development*, gồm Lab 08 (Language Foundations), Lab 09 (DOM & Events), Lab 10 (jQuery).
+**Lớp:** 26C3INF50902701  
 
 ## Mục tiêu
-- Viết JavaScript nhúng và liên kết file ngoài; sử dụng Console, arrays, functions, objects.
-- Sử dụng Document Object Model để tương tác với các phần tử và biểu mẫu.
-- Sử dụng jQuery để xử lý sự kiện, hiệu ứng và AJAX.
-- Tổ chức mã nguồn có cấu trúc, phục vụ website thương mại điện tử.
+Thực hiện ba bài lab JavaScript: Lab 08 — Language Foundations; Lab 09 — DOM and Events; Lab 10 — jQuery. Mỗi Exercise có một thư mục và tệp `index.html` riêng theo mục 2.1 của hướng dẫn giảng viên.
 
 ## Cấu trúc thư mục
 ```text
-JavaScript-Labs/
-├── index.html           # Trang chủ portfolio
-├── README.md            # Hướng dẫn
-├── Lab08/
-│   ├── index.html       # Bài tập 8.1 → 8.11, minh họa tương tác
-│   └── js/hello.js      # JavaScript liên kết từ bên ngoài
-├── Lab09/               # Bài thực hành DOM và Events
-└── Lab10/               # Bài thực hành jQuery
+ecommerce-ui-improvement./
+├── CSS-CoBan/                    # Bài thực hành trước, giữ nguyên
+├── index.html                    # Trang gốc repository, giữ nguyên
+└── JavaScript-Labs/
+    ├── index.html                # Trang chủ JavaScript Labs
+    ├── README.md
+    ├── css/
+    │   └── style.css
+    ├── js/
+    │   └── main.js
+    ├── Lab08/
+    │   ├── index.html            # Danh sách bài Lab 08
+    │   ├── Exercise01/
+    │   │   └── index.html
+    │   ├── Exercise02/ ... Exercise11/
+    │   └── js/hello.js
+    ├── Lab09/
+    │   ├── index.html
+    │   └── Exercise01/ ... Exercise08/
+    └── Lab10/
+        ├── index.html
+        └── Exercise01/ ... Exercise10/
 ```
 
-## Cách chạy
-1. Mở [trang chủ JavaScript Labs](./index.html) hoặc liên kết GitHub Pages bên dưới.
-2. Chọn từng Lab từ trang chủ.
-3. Nhấn nút **Chạy / Xem kết quả** của mỗi bài thực hành.
-4. Với bài Console, nhấn `F12` → **Console** để xem thông tin.
+**Lưu ý:** `Lab08/Exercise03/` có thêm tệp `script.js` minh họa cách liên kết JavaScript từ file ngoài.
+
+## Nội dung từng Lab
+- **Lab 08:** JavaScript cơ bản, thẻ script, Console, Array, Function, Object (11 Exercise).
+- **Lab 09:** Chọn/chỉnh sửa DOM, quan hệ phần tử, sự kiện, form, validation (8 Exercise).
+- **Lab 10:** jQuery selectors, listeners, DOM insertion, animation, AJAX (10 Exercise).
+
+## Truy cập
+1. Mở `JavaScript-Labs/index.html` hoặc đường dẫn GitHub Pages.
+2. Chọn Lab 08 / Lab 09 / Lab 10.
+3. Trên trang của mỗi Lab, chọn liên kết `ExerciseXX` để mở bài tập độc lập.
+4. Dùng F12 → Console cho các bài yêu cầu xem log.
+5. Lab 10 dùng CDN jQuery và ví dụ AJAX đến JSONPlaceholder, vì vậy cần kết nối Internet.
 
 **Repository:** https://github.com/miunguyen1799-cell/ecommerce-ui-improvement.  
-**GitHub Pages (khi đã bật):** https://miunguyen1799-cell.github.io/ecommerce-ui-improvement./JavaScript-Labs/
+**GitHub Pages (sau khi bật):** https://miunguyen1799-cell.github.io/ecommerce-ui-improvement./JavaScript-Labs/
 
-> Không sửa các thư mục bài tập cũ như `CSS-CoBan`. Bản thực hành tương tác dùng để minh họa kết quả, cần tiếp tục đối chiếu đầy đủ từng bước trong tài liệu PDF và bổ sung ảnh chụp kết quả thật vào báo cáo Word.
+## Trạng thái công việc
+Cấu trúc thư mục theo mẫu 2.1 đã tạo đủ 29 trang Exercise độc lập. Đây là các bài minh họa chức năng theo chủ đề, **chưa xác nhận đối chiếu toàn bộ từng bước và nội dung mã nguồn với walkthrough gốc của giảng viên**. Chưa có báo cáo Word kèm ảnh chụp màn hình thực tế; cần kiểm thử từng bài trên trình duyệt trước khi nộp.
