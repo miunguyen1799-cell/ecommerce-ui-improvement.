@@ -1,11 +1,13 @@
-/* Exercise 9.6 — Debugging Events: set a breakpoint at alert(). */
-var boxClass = "movingDiv";
+// this variable has global scope
+var boxClass = 'movingDiv';
+
 function outputBox(num) {
     var box = "<div class='" + boxClass + "' id='div" + num + "'>";
     box += "This is div " + num;
     box += "</div>";
     return box;
 }
+
 window.addEventListener("load", function () {
     var divs = document.querySelectorAll(".movingDiv");
     for (var i = 0; i < divs.length; i++) {
