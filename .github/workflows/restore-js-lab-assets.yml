@@ -1,0 +1,34 @@
+name: Restore original JavaScript lab assets
+
+on:
+  push:
+    paths:
+      - ".github/workflows/restore-js-lab-assets.yml"
+      - "JavaScript-Labs/tools/restore_original_assets.py"
+      - "JavaScript-Labs/source-original/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Restore original CSS, JS, artwork, flags and walkthrough files
+        run: python3 JavaScript-Labs/tools/restore_original_assets.py
+      - name: Commit extracted source assets if changed
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add JavaScript-Labs
+          if ! git diff --cached --quiet; then
+            git commit -m "assets: restore original instructor images and walkthrough sources"
+            git push origin main
+          fi
