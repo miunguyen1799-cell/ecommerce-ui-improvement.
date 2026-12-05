@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exercise 8.1 — Enabling/Disabling JavaScript</title>
+<link rel="stylesheet" href="../CSS-CoBan/css/style.css">
+<style>
+main{max-width:1000px}.bar{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 22px}.bar a,.action{display:inline-block;border:1px solid #ded7ed;background:#fff;border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:650;color:#5942a0}
+.kicker{color:#7654c6;font-weight:750;letter-spacing:.07em}.panel{line-height:1.75}.steps{padding-left:25px}.steps li{margin-bottom:12px}.output{background:#f8f5ff;border:2px solid #d2c2fa;border-radius:18px;padding:24px}.output strong{display:block;font-size:clamp(20px,3vw,28px);color:#4b3582}.output p{margin:6px 0 0}.js-on{display:none}.js-off{display:block}.small{color:#5c5670;font-size:.94rem}.checklist{margin-top:15px}.checklist label{display:block;padding:7px 0}code{background:#f0edf8;padding:3px 7px;border-radius:6px;overflow-wrap:anywhere}h2{margin-top:4px}
+</style>
+</head>
+<body><main>
+<nav class="bar"><a href="index.html">← Trang chủ JavaScript Labs</a><a href="lab08-walkthrough02.html">Bài 8.2 →</a><a href="../CSS-CoBan/">CSS Lab 04</a></nav>
+<header><div class="avatar">8.1</div><div><small>LAB 08 · JAVASCRIPT 1: LANGUAGE FOUNDATIONS</small><h1>Enabling / Disabling JavaScript</h1><p>Bật và tắt JavaScript trong trình duyệt</p></div></header>
+<section class="panel">
+<p class="kicker">MỤC TIÊU</p><h2>Yêu cầu thực hành</h2>
+<p>Em kiểm tra cách bật và tắt tính năng thực thi JavaScript trong Chrome, Microsoft Edge hoặc Firefox. Em mở trang kiểm thử của giáo trình để so sánh hai trạng thái <strong>You have JavaScript enabled</strong> và <strong>You have JavaScript disabled</strong>.</p>
+<p class="small">Đường dẫn theo PDF: <a href="http://examples.funwebdev.com/JavaScriptTest.php" target="_blank" rel="noopener noreferrer">examples.funwebdev.com/JavaScriptTest.php</a>. Đây là website cũ nên có thể không truy cập được; phần kiểm tra bên dưới là phương án thay thế và vẫn cho phép đối chiếu hai trạng thái thật.</p>
+</section>
+<section class="panel">
+<p class="kicker">KẾT QUẢ CHẠY THỰC TẾ</p><h2>Kiểm tra JavaScript trong trình duyệt</h2>
+<div class="output" aria-live="polite">
+ <div class="js-off"><strong>You have JavaScript disabled</strong><p>JavaScript đang tắt hoặc bị chặn ở trang này.</p></div>
+ <div class="js-on"><strong>You have JavaScript enabled</strong><p>JavaScript đang được bật và mã kiểm thử đã chạy thành công.</p></div>
+</div>
+<noscript><p class="small">Thông báo dự phòng: JavaScript không chạy; phần trạng thái tắt đang được hiển thị bằng HTML và CSS.</p></noscript>
+<p class="small">Trang không có nút giả lập: trạng thái thay đổi khi bạn thực sự thay đổi cài đặt JavaScript rồi tải lại trang.</p>
+</section>
+<section class="panel">
+<p class="kicker">QUY TRÌNH THỰC HIỆN</p><h2>Các bước làm bài</h2>
+<ol class="steps">
+<li><strong>Kiểm tra khi bật:</strong> Mở trang này với JavaScript đang cho phép. Xác nhận dòng <em>You have JavaScript enabled</em>; chụp ảnh màn hình làm minh chứng 8.1a.</li>
+<li><strong>Tắt JavaScript:</strong> Chrome: mở <code>chrome://settings/content/javascript</code>; Edge: <code>edge://settings/content/javascript</code>. Trong Firefox có thể vào <code>about:config</code>, tìm <code>javascript.enabled</code> và đổi sang <code>false</code> (thao tác nâng cao).</li>
+<li><strong>Kiểm tra khi tắt:</strong> Trở lại tab bài tập, nhấn <strong>Ctrl + R</strong> để tải lại. Quan sát dòng <em>You have JavaScript disabled</em>; chụp màn hình minh chứng 8.1b.</li>
+<li><strong>Bật lại:</strong> Khôi phục thiết lập JavaScript về trạng thái cho phép (Firefox: <code>true</code>), tải lại trang và xác nhận trạng thái bật để tiếp tục các bài Lab.</li>
+</ol>
+<p class="small">Nếu bạn thay đổi thiết lập trong một tab khác, hãy tải lại tab bài tập. Đối với DevTools, lệnh Disable JavaScript là lựa chọn thử nghiệm tạm thời khác trên Chrome.</p>
+</section>
+<section class="panel">
+<p class="kicker">TỰ ĐÁNH GIÁ</p><h2>Nhận xét kết quả</h2>
+<p>Qua Exercise 8.1, em nhận thấy JavaScript là thành phần giúp các trang web thực hiện những chức năng động. Khi tắt JavaScript, mã lệnh không được thực thi, nhưng HTML và CSS vẫn có thể hiển thị nội dung dự phòng. Vì vậy, em cần kiểm tra website ở cả hai trạng thái và bật lại JavaScript trước khi thực hiện các bài tiếp theo.</p>
+<div class="checklist"><label><input type="checkbox"> Đã quan sát trạng thái enabled</label><label><input type="checkbox"> Đã quan sát trạng thái disabled</label><label><input type="checkbox"> Đã chụp hai ảnh minh chứng</label><label><input type="checkbox"> Đã bật lại JavaScript</label></div>
+<p class="small">Các ô kiểm chỉ để bạn tự đánh dấu trên trang, không lưu minh chứng lên GitHub. Chụp ảnh bằng Win + Shift + S trên Windows.</p>
+</section>
+<footer>Exercise 8.1 · Nguyễn Thị Xuân Mai · <a href="index.html">Quay lại danh sách Lab 08</a></footer>
+</main>
+<style id="dynamic-status">.js-on{display:none}.js-off{display:block}</style>
+<script>document.getElementById('dynamic-status').textContent='.js-on{display:block}.js-off{display:none}';</script>
+</body></html>
