@@ -7,7 +7,12 @@
     <style>
       /* Exercise 10.6 starts with the image visible, as in the reference. */
       main figure { display: block; }
-      main figure img { max-width: 100%; height: auto; }
+      main figure img {
+        display: block;
+        width: 600px;
+        max-width: min(100%, 600px);
+        height: auto;
+      }
     </style>
     
     <script src="js/jquery-3.1.1.min.js"></script>    
