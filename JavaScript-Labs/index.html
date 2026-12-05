@@ -1,10 +1,93 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <title>JavaScript Labs</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Labs | Nguyễn Thị Xuân Mai</title>
+  <link rel="stylesheet" href="../CSS-CoBan/css/style.css">
+  <style>
+    .eyebrow{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:#d8ccff}
+    .subtitle{margin:9px 0 0;color:#e6dffc}
+    .tile{transition:transform .18s,box-shadow .18s}
+    .tile:hover{transform:translateY(-3px)}
+    .tile h3{margin:10px 0 4px;font-size:1.08rem}
+    .tile>span:last-child{font-weight:700;color:#5942a0}
+    .muted{color:#57536a}
+    .quicklinks{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+    .quicklinks a{display:inline-block;border:1px solid #ddd5ef;background:white;border-radius:12px;padding:9px 15px;text-decoration:none;font-weight:650}
+    .quicklinks a:hover{border-color:#7654c6}
+    .status{border-left:4px solid #7654c6}
+    #exercise-81:target{outline:2px solid #7654c6;outline-offset:4px}
+    .state{font-weight:750}
+    @media(max-width:540px){main{padding:18px 14px}header{padding:22px}}
+  </style>
 </head>
 <body>
-  <h1>JavaScript Labs 08 - 09 - 10</h1>
+<main>
+  <header>
+    <div class="avatar" aria-label="Biểu tượng sinh viên">XM</div>
+    <div>
+      <div class="eyebrow">UEH · Phát triển ứng dụng thương mại điện tử</div>
+      <h1>JavaScript Labs</h1>
+      <p class="subtitle">Lab 08 · Language Foundations &nbsp;|&nbsp; Lab 09 · DOM & Events &nbsp;|&nbsp; Lab 10 · jQuery</p>
+      <strong>Nguyễn Thị Xuân Mai</strong><br>
+      MSSV: 882020349 · LHP: 26C3INF50902701
+    </div>
+  </header>
+
+  <nav class="quicklinks" aria-label="Điều hướng">
+    <a href="../CSS-CoBan/">Bài CSS cơ bản</a>
+    <a href="#lab08">Lab 08</a>
+    <a href="#lab09">Lab 09</a>
+    <a href="#lab10">Lab 10</a>
+    <a href="https://github.com/miunguyen1799-cell/ecommerce-ui-improvement./tree/main/JavaScript-Labs">Mã nguồn GitHub</a>
+  </nav>
+
+  <section class="panel">
+    <h2>Giới thiệu</h2>
+    <p>Trong học phần Phát triển ứng dụng thương mại điện tử, em thực hành JavaScript theo ba chủ đề: nền tảng ngôn ngữ, thao tác DOM và xử lý sự kiện, cùng thư viện jQuery. Các bài được sắp xếp theo thứ tự của tài liệu giảng viên, có liên kết đến tệp thực hành tương ứng.</p>
+  </section>
+
+  <section id="lab08">
+    <h2>Lab 08 — JavaScript 1: Language Foundations</h2>
+    <p class="muted">11 bài thực hành · Nội dung theo PDF Lab 08 của giảng viên</p>
+    <div class="grid">
+      <a class="tile" href="#exercise-81"><span class="num">EXERCISE 8.1</span><h3>Enabling / Disabling JavaScript</h3><p>Kiểm tra trạng thái JavaScript trên trình duyệt.</p><span>Xem hướng dẫn →</span></a>
+      <a class="tile" href="lab08-walkthrough02.html"><span class="num">EXERCISE 8.2</span><h3>Embedded JavaScript</h3><p>Nhúng mã JavaScript trực tiếp trong thẻ head.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough02.html"><span class="num">EXERCISE 8.3</span><h3>External JavaScript</h3><p>Liên kết tệp JS ngoài, sử dụng document.write().</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough02.html"><span class="num">EXERCISE 8.4</span><h3>Using noscript</h3><p>Hiển thị thông báo khi trình duyệt tắt JavaScript.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough02.html"><span class="num">EXERCISE 8.5</span><h3>Browser Console</h3><p>Quan sát lỗi và thông điệp trong DevTools.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough06.html"><span class="num">EXERCISE 8.6</span><h3>Built-in Objects</h3><p>Làm việc với String, Date và Math.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough07.html"><span class="num">EXERCISE 8.7</span><h3>Arrays</h3><p>Tạo lịch 30 ngày bằng mảng và vòng lặp.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough08.html"><span class="num">EXERCISE 8.8</span><h3>Functions &amp; Scope</h3><p>Viết hàm tạo các khối DIV và tìm hiểu phạm vi biến.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough09.html"><span class="num">EXERCISE 8.9</span><h3>Functions as Objects</h3><p>Tính tiền đơn hàng bằng hàm ẩn danh.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough10.html"><span class="num">EXERCISE 8.10</span><h3>Creating Objects</h3><p>Khởi tạo và sử dụng các đối tượng đơn hàng.</p><span>Mở file thực hành →</span></a>
+      <a class="tile" href="lab08-walkthrough11.html"><span class="num">EXERCISE 8.11</span><h3>Arrays of Objects</h3><p>Duyệt danh sách quốc gia và hiển thị quốc kỳ.</p><span>Mở file thực hành →</span></a>
+    </div>
+  </section>
+
+  <section class="panel" id="exercise-81">
+    <h2>Exercise 8.1 — Bật / tắt JavaScript</h2>
+    <p>Em kiểm tra JavaScript trong cài đặt trình duyệt, sau đó tải lại trang để quan sát sự khác biệt.</p>
+    <p class="state" id="js-state">JavaScript đang tắt hoặc chưa chạy.</p>
+    <noscript><p>Thông báo từ thẻ noscript: Trình duyệt đang tắt JavaScript.</p></noscript>
+    <p class="muted">Trên Chrome, có thể tìm tùy chọn JavaScript trong Settings → Privacy and security → Site settings → JavaScript. Sau khi thử, hãy bật lại JavaScript để các bài khác hoạt động.</p>
+    <script>document.getElementById('js-state').textContent='JavaScript đang bật và hoạt động.';</script>
+  </section>
+
+  <section class="panel status" id="lab09">
+    <h2>Lab 09 — DOM and Events</h2>
+    <p>Phần này sẽ được bổ sung sau khi hoàn thiện và kiểm tra Lab 08. Hiện chưa có liên kết bài thực hành Lab 09.</p>
+  </section>
+  <section class="panel status" id="lab10">
+    <h2>Lab 10 — jQuery</h2>
+    <p>Phần này sẽ được bổ sung tiếp theo với cùng phong cách thiết kế và cấu trúc điều hướng.</p>
+  </section>
+  <section class="panel">
+    <h2>Ghi chú về tiến độ</h2>
+    <p>Những liên kết trong Lab 08 hiện mở các tệp mẫu gốc của giảng viên. Các bài 8.3–8.5 cùng sử dụng tệp walkthrough02 theo tiến trình thực hành trong PDF. Phần mã JavaScript bên trong từng tệp vẫn cần được hoàn thiện và kiểm tra; trang chủ không thay thế việc làm bài.</p>
+  </section>
+  <footer>JavaScript Labs · Nguyễn Thị Xuân Mai · <a href="../CSS-CoBan/">Quay về CSS Lab 04</a></footer>
+</main>
 </body>
 </html>
