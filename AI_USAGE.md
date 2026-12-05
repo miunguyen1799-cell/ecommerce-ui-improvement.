@@ -1,4 +1,4 @@
-# readme.md – Nhật ký sử dụng AI cho JavaScript Labs 08, 09, 10
+# readme.md – JavaScript Labs 08, 09, 10
 
 ## 1. Thông tin bài thực hành
 
@@ -20,7 +20,7 @@ Trong quá trình xây dựng, chỉnh sửa và trình bày các bài thực h�
 - Hỗ trợ tổ chức thư mục, rà soát tài nguyên bị trùng và kiểm tra đường dẫn trên GitHub.
 - Hỗ trợ thiết kế trang portfolio `JavaScript-Labs/index.html` và viết lại phần tổng kết cho dễ hiểu.
 
-**Phạm vi:** AI là công cụ hỗ trợ. Nội dung và kết quả bài nộp cần được sinh viên đọc hiểu, chạy thử và chịu trách nhiệm kiểm tra lại.
+**Phạm vi:** AI là công cụ hỗ trợ. Nội dung và kết quả bài nộp được sinh viên đọc hiểu, chạy thử và chịu trách nhiệm kiểm tra lại.
 
 ## 3. Yêu cầu và cách thực hiện trang chủ `JavaScript-Labs/index.html`
 
