@@ -1,0 +1,2 @@
+// Solution for Exercise 10.10
+jQuery(function($){$('.animLoading').hide();$('#consume').on('click',()=>{$('.animLoading').show();$('#results ul').empty();$.ajax({url:'https://jsonplaceholder.typicode.com/posts',dataType:'json'}).done(items=>items.slice(0,6).forEach(it=>$('#results ul').append($('<li>').text(it.title)))).fail(()=>$('#results ul').append($('<li>').text('Request failed. Check Internet.'))).always(()=>$('.animLoading').hide());});});
