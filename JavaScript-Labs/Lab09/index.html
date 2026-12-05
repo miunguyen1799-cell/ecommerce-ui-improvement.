@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab 09 · DOM and Events | JavaScript Labs</title>
+<meta name="description" content="Danh sách 8 Exercise Lab 09 JavaScript DOM and Events">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#292344;--muted:#625d79;--purple:#5941a0;--line:#e7e0ef;--bg:#f7f5fb;--peach:#d97d73}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.75 "Be Vietnam Pro",system-ui,sans-serif}
+a{text-decoration:none;color:inherit}.wrap{max-width:1100px;margin:auto;padding:0 20px}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}.nav{min-height:75px;display:flex;align-items:center;gap:22px;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:800;font-size:17px}.links{display:flex;gap:20px;flex-wrap:wrap;color:var(--muted);font-weight:600;font-size:12px}
+.links a:hover,.back:hover{color:var(--purple)}
+main{padding-bottom:65px}.hero{margin:36px 0 30px;background:linear-gradient(115deg,#ece5fa,#faf1f1);border:1px solid var(--line);border-radius:22px;padding:40px clamp(22px,5vw,58px)}
+.kicker{text-transform:uppercase;letter-spacing:.15em;font-weight:800;font-size:11px;color:var(--purple)}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400}h1{font-size:clamp(32px,5.6vw,55px);line-height:1.15;margin:9px 0 13px}
+.hero p{max-width:680px;color:var(--muted);margin:0 0 16px}.back{font-weight:700;color:var(--purple)}
+.meta{display:flex;gap:9px;flex-wrap:wrap}.meta span{background:#ffffffa8;border:1px solid #ddd3ed;padding:5px 12px;border-radius:100px;font-size:11px;font-weight:700}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:0 0 16px;flex-wrap:wrap}.heading h2{font-size:32px;margin:0}.heading p{margin:0;color:var(--muted)}
+.exercises{background:white;border:1px solid var(--line);border-radius:20px;padding:10px 22px;box-shadow:0 5px 22px #25153c0a}
+.exercise{display:flex;align-items:center;gap:18px;padding:18px 4px;border-bottom:1px solid #eee9f4;transition:background .18s}.exercise:last-child{border-bottom:0}.exercise:hover{background:#faf7ff}
+.number{font-weight:800;color:var(--peach);background:#fcece8;border-radius:10px;min-width:54px;text-align:center;padding:9px 5px}
+.desc{flex:1;min-width:165px;display:grid;gap:3px}.desc strong{font-size:15px}.desc small{color:var(--muted);font-size:12px}
+.state{color:#625e79;background:#f1eff5;border-radius:30px;padding:5px 11px;font-size:11px;white-space:nowrap}.arrow{font-size:20px;color:var(--purple)}
+.note{margin-top:23px;border:1px solid var(--line);border-radius:16px;padding:21px;background:white;color:var(--muted)}.note strong{color:var(--ink)}.note p{margin:5px 0 0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:12px}
+@media(max-width:570px){.nav{padding:15px 0;align-items:start}.hero{margin-top:20px}.exercises{padding:6px 12px}.exercise{gap:11px}.state{display:none}.heading h2{font-size:26px}}
+</style></head>
+<body><header><div class="wrap nav"><a class="brand" href="../index.html">JavaScript Labs</a><nav class="links"><a href="../index.html">Trang chủ</a><a href="../Lab08/exercise.html">Lab 08 · Travel Posts</a><a href="#exercise-list">Danh sách Lab 09</a></nav></div></header>
+<main class="wrap"><section class="hero"><span class="kicker">PHẦN 3 · LAB 09</span><h1>JavaScript 2:<br>DOM and Events</h1><p>Thực hành truy xuất và chỉnh sửa DOM, xử lý các sự kiện của người dùng, tìm lỗi JavaScript và kiểm tra biểu mẫu theo tài liệu của giảng viên.</p><div class="meta"><span>08 Exercise</span><span>DOM Manipulation</span><span>Event Handling</span></div></section>
+<section id="exercise-list" aria-label="Danh sách bài Lab 09"><div class="heading"><h2>Danh sách bài thực hành</h2><p>Chọn bài để mở trực tiếp trang HTML.</p></div>
+<div class="exercises"><a class="exercise" href="lab09-walkthrough01.html" aria-label="Mở Exercise 9.1"><span class="number">9.1</span><span class="desc"><strong>Basic DOM Selection</strong><small>Chọn phần tử theo ID, class, tag và CSS selector</small></span><span class="state">Đã lập trình</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough02.html" aria-label="Mở Exercise 9.2"><span class="number">9.2</span><span class="desc"><strong>DOM Family Relations</strong><small>Khám phá quan hệ node, parent, child và sibling</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough03.html" aria-label="Mở Exercise 9.3"><span class="number">9.3</span><span class="desc"><strong>Modifying the DOM</strong><small>Tạo, thêm và xóa phần tử bằng JavaScript</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough04.html" aria-label="Mở Exercise 9.4"><span class="number">9.4</span><span class="desc"><strong>Simple Event Handling</strong><small>Sự kiện click, mouseover, mouseout và ẩn/hiện</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough05.html" aria-label="Mở Exercise 9.5"><span class="number">9.5</span><span class="desc"><strong>Responding to Load Events</strong><small>Sử dụng sự kiện load để truy cập DOM đúng thời điểm</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough05.html" aria-label="Mở Exercise 9.6"><span class="number">9.6</span><span class="desc"><strong>Debugging Events</strong><small>Đặt breakpoint trong DevTools trên bài 9.5</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough07.html" aria-label="Mở Exercise 9.7"><span class="number">9.7</span><span class="desc"><strong>Working with Forms</strong><small>Sự kiện focus và blur trên biểu mẫu</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="exercise" href="lab09-walkthrough08.html" aria-label="Mở Exercise 9.8"><span class="number">9.8</span><span class="desc"><strong>Form Validation</strong><small>Kiểm tra trường trống và hiển thị thông báo lỗi</small></span><span class="state">File mẫu</span><span class="arrow" aria-hidden="true">↗</span></a></div></section>
+<div class="note"><strong>Lưu ý về tiến độ</strong><p>Exercise 9.1 đã bổ sung JavaScript. Các trang còn lại đang là file mẫu gốc của thầy, chưa đánh dấu là hoàn thành. Exercise 9.6 dùng lại file 9.5 theo hướng dẫn debugging trong PDF. File HTML bài tập giữ giao diện nguyên gốc để kết quả thực hành không bị thay đổi.</p></div>
+</main><footer><div class="wrap">Nguyễn Thị Xuân Mai · JavaScript Labs 08–10 · <a class="back" href="../index.html">Quay lại trang chủ</a></div></footer></body></html>
