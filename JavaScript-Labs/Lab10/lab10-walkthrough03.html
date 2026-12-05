@@ -8,6 +8,16 @@
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="css/lab10.css">
+    <!-- Exercise 10.3: keep the intended default result visible even if jQuery fails -->
+    <style>
+      #sampleForm #email,
+      #sampleForm #pass2 {
+        background-color: #ffff00 !important;
+      }
+      #sampleForm label[for="pass"] {
+        color: #000000 !important;
+      }
+    </style>
     
     <script src="js/jquery-3.1.1.min.js"></script>    
     
