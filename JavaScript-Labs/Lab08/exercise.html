@@ -6,10 +6,18 @@
     <title>Lab 08 | Travel Posts — Nguyễn Thị Xuân Mai</title>  
 	
     <!-- Latest compiled and minified CSS -->
-    <link rel="stylesheet" href="../css/lab08-bootstrap-local.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
     <link rel="stylesheet" href="../css/theme.css">    
     
     <script type="text/javascript" language="javascript" src="../js/travel-data.js"></script>    
+<style>
+/* Chỉ định dạng hộp thoại chi tiết, không can thiệp bố cục Bootstrap gốc. */
+.modal-lightbox[hidden]{display:none}
+.modal-lightbox{position:fixed;inset:0;z-index:1100;background:rgba(20,34,53,.66);display:flex;align-items:center;justify-content:center;padding:24px}
+.modal-lightbox .modal-content{position:relative;width:min(580px,100%);padding:28px;border-radius:6px;background:#fff}
+.modal-lightbox .modal-close{position:absolute;top:7px;right:16px;border:0;background:transparent;font-size:30px;cursor:pointer}
+.footer-note{max-width:1170px;margin:25px auto;padding:20px 15px;border-top:1px solid #ddd;color:#777}
+</style>
 </head>
 <body>
     
