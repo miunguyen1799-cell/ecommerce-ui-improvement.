@@ -1,0 +1,23 @@
+/* Giao diện riêng cho bài thực hành Lab 08 — không thay đổi CSS Lab 04 */
+*{box-sizing:border-box}body{background:#f7f5fb;color:#28223d;margin:0;font:15px/1.7 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:25px 20px 55px}a{color:#6046aa}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+nav a{color:#6046aa;text-decoration:none;background:white;border:1px solid #e2d9f0;border-radius:11px;padding:9px 14px;font-weight:650}
+nav a:hover{background:#ede6fa}
+header{background:#292344;border-radius:20px;color:white;padding:27px 30px;margin-bottom:20px}
+header small{color:#d6c5ff;letter-spacing:.09em;font-weight:800}
+header h1{margin:6px 0;font-size:clamp(25px,4vw,40px);line-height:1.2}
+header p{margin:0;color:#e0d9f1}
+.panel{background:white;border:1px solid #e7e0ef;border-radius:17px;padding:23px;margin:18px 0}
+.panel h2{font-size:20px;margin:0 0 10px}.panel p{margin:8px 0}
+.demo{background:#f9f7fd;border:1px dashed #c7b6e2;border-radius:12px;padding:18px;overflow-x:auto}
+pre{background:#292344;color:#f2edff;padding:17px;border-radius:12px;overflow:auto;line-height:1.6}
+.movingDiv{display:inline-grid;place-items:center;width:132px;min-height:91px;margin:7px;border:2px solid #a18bd1;background:#f0e9fc;border-radius:13px;color:#403064;font-weight:700}
+.lab-calendar{border-collapse:collapse;width:100%;text-align:center;background:white;min-width:420px}
+.lab-calendar th,.lab-calendar td{border:1px solid #ddd4ed;padding:11px;min-width:45px}
+.lab-calendar th{background:#5e47a5;color:#fff}.lab-calendar td:hover{background:#f1eafe}
+.cart{border-collapse:collapse;width:min(100%,540px)}.cart th,.cart td{padding:13px 18px;border:1px solid #e4dbef;text-align:left}.cart .total{background:#eee8fa;font-weight:800}
+.order-box{display:inline-block;vertical-align:top;margin:8px;padding:13px 20px;border:1px solid #d9cdea;background:white;border-radius:12px}
+.country-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.country-card{background:white;border:1px solid #e7dff0;border-radius:14px;padding:17px}.country-card img{width:58px;height:39px;object-fit:contain}.country-card h2{margin:8px 0}.country-card p{margin:5px 0;font-size:14px}
+.notice{font-size:13px;color:#63597d}footer{margin-top:20px;color:#675e7c;font-size:13px}
+button{font:inherit;border:0;background:#6046aa;color:white;padding:10px 15px;border-radius:10px;cursor:pointer}button:hover{background:#4c358c}
