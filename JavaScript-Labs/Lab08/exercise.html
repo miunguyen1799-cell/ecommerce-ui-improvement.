@@ -120,12 +120,20 @@
          </div>
         
       <!-- replace pagination with function call -->
-      <ul class="pagination">
-<li class="active"><a href="#posts-list" data-show="all">All</a></li>
-<li><a href="#posts-list" data-show="1">1</a></li>
-<li><a href="#posts-list" data-show="2">2</a></li>
-<li><a href="#posts-list" data-show="3">3</a></li>
+      <ul class="pagination" aria-label="Phân trang bài viết">
+<li><a href="#posts-list" data-page-action="previous" aria-label="Trang trước">&laquo;</a></li>
+<li><a href="#posts-list" data-page="1">1</a></li>
+<li><a href="#posts-list" data-page="2">2</a></li>
+<li><a href="#posts-list" data-page="3">3</a></li>
+<li class="active"><a href="#posts-list" data-page="4" aria-current="page">4</a></li>
+<li><a href="#posts-list" data-page="5">5</a></li>
+<li><a href="#posts-list" data-page="6">6</a></li>
+<li><a href="#posts-list" data-page="7">7</a></li>
+<li><a href="#posts-list" data-page="8">8</a></li>
+<li><a href="#posts-list" data-page="9">9</a></li>
+<li><a href="#posts-list" data-page-action="next" aria-label="Trang tiếp">&raquo;</a></li>
 </ul>
+<p id="pageInfo" class="text-muted small" role="status" aria-live="polite"></p>
       
       </div>  <!-- end main content column -->
    </div>  <!-- end main content row -->
@@ -161,15 +169,29 @@
      document.getElementById("closePost").focus();
    });
  });
- var rows=document.querySelectorAll(".postlist > .row"), lines=document.querySelectorAll(".postlist > hr");
- document.querySelectorAll("[data-show]").forEach(function(a){
-  a.addEventListener("click",function(){
-   var page=this.getAttribute("data-show");
-   rows.forEach(function(r,i){r.style.display=page==="all"||Number(page)===i+1?"":"none";});
-   lines.forEach(function(line){line.style.display=page==="all"?"":"none";});
-   document.querySelectorAll(".pagination li").forEach(function(li){li.classList.remove("active");});
-   this.parentElement.classList.add("active");
-  });
+ var currentPage = 4;
+ var pageInfo = document.getElementById("pageInfo");
+ function showPage(page) {
+   currentPage = Math.max(1, Math.min(9, page));
+   document.querySelectorAll(".pagination [data-page]").forEach(function(link) {
+     var active = Number(link.getAttribute("data-page")) === currentPage;
+     link.parentElement.classList.toggle("active", active);
+     if (active) link.setAttribute("aria-current", "page");
+     else link.removeAttribute("aria-current");
+   });
+   pageInfo.textContent = currentPage === 4 ? "" :
+     "Đang chọn trang " + currentPage + ". Dữ liệu gốc chỉ có 3 bài đăng; các số trang khác là phần minh họa của mẫu.";
+ }
+ document.querySelectorAll(".pagination [data-page]").forEach(function(link) {
+   link.addEventListener("click", function(event) {
+     event.preventDefault(); showPage(Number(this.getAttribute("data-page")));
+   });
+ });
+ document.querySelectorAll(".pagination [data-page-action]").forEach(function(link) {
+   link.addEventListener("click", function(event) {
+     event.preventDefault();
+     showPage(currentPage + (this.getAttribute("data-page-action") === "next" ? 1 : -1));
+   });
  });
  document.querySelectorAll(".list-group-item a[href='#']").forEach(function(a){
   a.addEventListener("click",function(e){
