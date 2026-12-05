@@ -19,6 +19,16 @@
 <body>
   <header><h1>Many DIVs to illustrate</h1></header>
   <script>
+    // Dự phòng nếu tài nguyên JS ngoài chưa tải được.
+    if (typeof outputBox !== "function") {
+      var boxClass = "movingDiv";
+      function outputBox(num) {
+        var box = "<div class='" + boxClass + "' id='div" + num + "'>";
+        box += "This is div " + num;
+        box += "</div>";
+        return box;
+      }
+    }
     // add function calls here
     for (var count = 1; count < 6; count++) {
       document.write(outputBox(count));
