@@ -1,13 +1,7 @@
-# CSS cơ bản
+# Fundamentals of Web Development, 2nd Edition
+### Chapter 10 [JavaScript 3: jQuery], Lab
 
-Kho bài thực hành CSS cơ bản.
-
-## Cấu trúc
-
-- `index.html`: trang chủ của repository.
-- `css/style.css`: CSS dùng chung.
-- `Lab04/`: bài thực hành Lab04.
-- `Lab04/Exercise01` đến `Lab04/Exercise13`: từng bài tập riêng.
-- `Lab04/images/`: hình ảnh dùng cho Lab04.
-
-Mở `index.html` bằng trình duyệt để bắt đầu.
+What You Will Learn
+* Extending JavaScript using jQuery
+* Manipulating the DOM and handling events using jQuery
+* Making asynchronous requests in JavaScript using jQuery
