@@ -1,0 +1,20 @@
+/* Lab 09 – Bootstrap 3-style fallback when CDN cannot load */
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;font-size:14px;line-height:1.42857143;background:#fff;margin:0}
+.container{width:min(1170px,calc(100% - 30px));margin:20px auto}
+.row{display:flex;flex-wrap:wrap;margin:0 -15px}
+#first{display:block;margin-bottom:18px}
+#first h1{font-size:36px;font-weight:500;margin:20px 0 10px}
+#first p{margin:0 0 10px}
+.form-control{display:block;width:100%;box-sizing:border-box;padding:6px 12px;font-size:14px;border:1px solid #ccc;border-radius:4px}
+.col-md-4{box-sizing:border-box;width:33.3333%;padding:0 15px}
+.col-md-3{box-sizing:border-box;width:25%;padding:0 15px}
+.img-responsive{display:block;max-width:100%;height:auto}
+.btn{display:inline-block;padding:6px 12px;border-radius:4px;border:1px solid transparent;cursor:pointer}
+.btn-primary{color:white;background:#337ab7;border-color:#2e6da4}
+#stories{padding:15px 0}#stories p{margin:10px 0}
+#features{padding:14px 0;background:#eee;margin-top:15px}
+.list-unstyled{padding:0;list-style:none;width:100%;display:flex}
+.list-unstyled>li{width:25%}
+.center-icons{text-align:center;padding:20px 5px}.count-number{font-size:24px;font-weight:bold}
+.hidden{display:none!important}
+@media(max-width:650px){.col-md-4{width:100%;margin-bottom:15px}.col-md-3{width:50%}.list-unstyled{flex-wrap:wrap}.list-unstyled>li{width:50%}}
