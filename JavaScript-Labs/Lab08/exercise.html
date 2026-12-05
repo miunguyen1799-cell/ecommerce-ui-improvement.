@@ -1,35 +1,61 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lab 08 · Travel Posts Exercise | Nguyễn Thị Xuân Mai</title>
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel Posts — Lab 08 | Nguyễn Thị Xuân Mai</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f5fb;color:#292344;font:15px/1.7 system-ui,sans-serif}a{color:#5941a0;text-decoration:none}button,input{font:inherit}button{cursor:pointer}
-.top{background:#292344;color:white;padding:20px 0}.wrap{max-width:1160px;margin:auto;padding:0 20px}.topinner{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}.top a{color:#ded3ff}.top strong{font-size:19px}.top small{display:block;color:#e2daff}.shell{display:grid;grid-template-columns:270px 1fr;gap:25px;padding-top:32px;padding-bottom:44px}.panel,.post,.hero,.detail{background:white;border:1px solid #e6e0ee;border-radius:17px;box-shadow:0 6px 22px #24163d0a}.panel{margin-bottom:18px;overflow:hidden}.panel h2{margin:0;background:#ede6fa;padding:13px 18px;color:#493380;font-size:15px}.side-list{list-style:none;margin:0;padding:8px}.side-list li button{border:0;background:transparent;width:100%;text-align:left;padding:10px 13px;border-radius:9px;color:#4f4767}.side-list li button:hover,.side-list li button.active{background:#5d45a5;color:#fff}.breadcrumb{font-size:13px;color:#746b8d;margin-bottom:18px}.hero{padding:32px;background:linear-gradient(110deg,#eae2fa,#f9f2ef);margin-bottom:20px}.hero small{color:#6245a9;text-transform:uppercase;letter-spacing:.13em;font-weight:750}.hero h1{font-size:clamp(30px,4vw,43px);margin:4px 0}.hero p{color:#635a78;margin:0 0 14px}.button{border:0;color:#fff;background:#6145aa;padding:10px 16px;border-radius:9px;display:inline-block}.post{display:grid;grid-template-columns:166px 1fr;gap:20px;padding:18px;margin:18px 0}.post img{width:166px;height:150px;object-fit:cover;border-radius:12px}.post h2{font-size:21px;margin:0 0 6px}.meta{color:#827992;font-size:12px}.post p{color:#615b6e;margin:9px 0}.read{color:#5941a0;font-weight:750;border:0;background:none;padding:0}.detail{padding:24px;margin:20px 0;border-left:4px solid #7654c6}.detail[hidden]{display:none}.detail h2{margin-top:0}.caption{font-size:12px;color:#716782}.search{padding:12px 15px;border:1px solid #d9d0e9;border-radius:12px;width:100%;background:white;margin-bottom:10px}.status{margin:12px 0;color:#706981}.notice{padding:22px;border-radius:13px;background:#f0ebfa;margin-top:22px}.notice h2{font-size:18px;margin:0}.notice p{margin:6px 0}.pagination{display:flex;gap:8px;margin:20px 0}.pagination button{border:1px solid #d9d0e9;background:white;border-radius:8px;padding:7px 12px}.pagination button.active{color:white;background:#5e48a0}.pagination button:disabled{opacity:.45;cursor:default}
-@media(max-width:760px){.shell{grid-template-columns:1fr}.post{grid-template-columns:110px 1fr;gap:13px}.post img{width:110px;height:112px}.post h2{font-size:17px}}@media(max-width:430px){.post{display:block}.post img{width:100%;height:180px}}
-</style></head><body>
-<header class="top"><div class="wrap topinner"><div><strong>Travel Posts · Lab 08</strong><small>JavaScript 1: Language Foundations · Nguyễn Thị Xuân Mai</small></div><nav><a href="../index.html">← JavaScript Labs</a> · <a href="../lab08-exercise01.html">Exercise 8.1</a></nav></div></header>
-<div class="wrap shell"><aside aria-label="Danh mục du lịch">
-<section class="panel"><h2>Continents · Châu lục</h2><ul id="continents" class="side-list"></ul></section>
-<section class="panel"><h2>Popular Countries · Quốc gia</h2><ul id="countries" class="side-list"></ul></section>
-</aside><main>
-<div class="breadcrumb"><a href="../index.html">Trang chủ</a> / Lab 08 / Travel Posts</div>
-<section class="hero"><small>Travel stories · JavaScript demo</small><h1>Posts</h1><p>Read other travellers' posts — Bài thực hành dựng danh sách bài đăng từ mảng đối tượng JavaScript.</p><a class="button" href="#postlist">Xem bài đăng ↓</a></section>
-<label for="search">Tìm kiếm bài đăng</label><input id="search" class="search" type="search" placeholder="Nhập tiêu đề, tác giả hoặc nội dung..." autocomplete="off">
-<p class="status" id="status" aria-live="polite"></p><section id="postlist" aria-label="Danh sách bài đăng"></section><div id="detail" class="detail" hidden tabindex="-1"></div><nav class="pagination" id="pages" aria-label="Phân trang"></nav>
-<section class="notice"><h2>Mục tiêu và kết quả thực hành</h2><p>Em sử dụng dữ liệu từ tệp <code>js/travel-data.js</code> của bài mẫu để xây dựng danh sách quốc gia, châu lục và các bài viết. Em thay thế nội dung HTML lặp lại bằng vòng lặp và các phần tử DOM, đồng thời bổ sung tìm kiếm, xem chi tiết và phân trang để liên kết có thể thao tác trên GitHub Pages.</p><p class="caption">Bố cục tham khảo Travel Posts từ tệp exercise.html của giáo trình. Đây là bản thực hành giao diện cải tiến, không phải trang tổng hợp 11 bài Exercise.</p></section>
-</main></div>
-<script src="../js/travel-data.js"></script><script>
+:root{--blue:#31708f;--panel:#d9edf7;--line:#bce8f1;--purple:#6045a1}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:#333;font:14px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}a{color:#337ab7;text-decoration:none}a:hover{text-decoration:underline}button{font:inherit;cursor:pointer}
+.container{width:min(1170px,calc(100% - 34px));margin:22px auto}.layout{display:grid;grid-template-columns:25% 75%;gap:0}.sidebar{padding:0 15px 0 0}.content{min-width:0;padding-left:15px}
+.panel{border:1px solid var(--line);border-radius:4px;margin-bottom:20px;overflow:hidden;background:#fff;box-shadow:0 1px 1px #0000000d}.panel-heading{background:var(--panel);color:var(--blue);font-size:16px;padding:10px 15px}.list-group{list-style:none;margin:0;padding:0}.list-group li{border-top:1px solid #ddd}.list-group li:first-child{border-top:0}.list-group button{display:block;width:100%;border:none;text-align:left;background:#fff;padding:10px 15px;color:#555}.list-group button:hover{background:#f5f5f5}.list-group button.selected{background:#337ab7;color:white}
+.breadcrumb{background:#f5f5f5;border-radius:4px;margin:0 0 20px;padding:8px 15px;color:#777;list-style:none;display:flex;gap:8px}.breadcrumb li:not(:last-child)::after{content:"/";margin-left:8px;color:#bbb}
+.jumbotron{background:#eee url("../css/post-background.jpg") center/cover no-repeat;border-radius:6px;padding:48px 38px;margin-bottom:30px;min-height:225px}.jumbotron h1{font-size:clamp(36px,5vw,60px);font-weight:500;line-height:1.1;margin:0 0 10px}.jumbotron p{font-size:21px;font-weight:200;margin:0 0 16px}.btn{display:inline-block;border:1px solid transparent;border-radius:4px;padding:7px 13px;font-size:14px;background:#337ab7;color:white;text-align:center}.btn:hover{background:#286090;color:white;text-decoration:none}.btn-warning{background:#f0ad4e;font-size:18px;padding:10px 16px}.btn-warning:hover{background:#ec971f}
+.post{display:grid;grid-template-columns:17% 83%;gap:0;padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid #eee}.post-image{padding-right:16px}.post-image img{display:block;width:100%;border:1px solid #ddd;border-radius:4px;padding:4px;background:white}.post-body{padding-left:8px}.post h2{font-size:30px;font-weight:500;line-height:1.1;margin:0 0 8px}.details{text-transform:uppercase;color:#777;font-size:11px;display:flex;justify-content:space-between;gap:10px}.excerpt{margin:7px 0 12px}.pagination{display:flex;gap:0;list-style:none;padding:0;margin:20px 0 30px}.pagination button{border:1px solid #ddd;color:#337ab7;background:white;padding:7px 12px;margin-left:-1px}.pagination button.active{background:#337ab7;color:white}.pagination button:disabled{color:#999;cursor:default}
+.return{background:#f7f5fb;border-top:1px solid #e8e0f3;padding:15px 0;color:#635a76}.return a{color:var(--purple)}.note{margin:20px 0;background:#f7f5fb;border-left:4px solid #8366bf;padding:14px 18px}.note h3{margin:0 0 7px}.note p{margin:0}
+dialog{border:1px solid #ddd;border-radius:9px;max-width:640px;width:calc(100% - 30px);box-shadow:0 15px 60px #0004;padding:24px}dialog::backdrop{background:#1820388c}dialog h2{margin:0 0 8px;font-size:25px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.sidebar,.content{padding:0}.sidebar{display:grid;grid-template-columns:1fr 1fr;gap:12px}.jumbotron{padding:30px 24px}}@media(max-width:530px){.sidebar{grid-template-columns:1fr}.post{grid-template-columns:108px 1fr}.post h2{font-size:21px}.jumbotron p{font-size:17px}.post-image{padding-right:8px}.details{display:block}.jumbotron{min-height:180px}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="layout">
+<aside class="sidebar" aria-label="Danh mục">
+<section class="panel"><div class="panel-heading">Continents</div><ul class="list-group" id="continents"></ul></section>
+<section class="panel"><div class="panel-heading">Popular Countries</div><ul class="list-group" id="countries"></ul></section>
+</aside>
+<main class="content">
+<ol class="breadcrumb"><li><a href="../index.html">Home</a></li><li><a href="../index.html#labs">Browse</a></li><li>Posts</li></ol>
+<section class="jumbotron" id="postJumbo"><h1>Posts</h1><p>Read other travellers' posts ... or create your own.</p><a href="#postlist" class="btn btn-warning">Learn more »</a></section>
+<div class="postlist" id="postlist"><p>Đang tải dữ liệu bài viết...</p></div>
+<ul class="pagination" id="pagination" aria-label="Danh sách trang"></ul>
+<section class="note"><h3>Ghi chú thực hành</h3><p>Em sử dụng mảng đối tượng từ tệp <code>travel-data.js</code> của thầy để xuất danh sách châu lục, quốc gia và bài viết bằng JavaScript. Vì dữ liệu mẫu chưa có thuộc tính châu lục/quốc gia cho từng bài đăng, các danh mục bên trái chỉ minh họa lựa chọn, không phải chức năng lọc nội dung.</p></section>
+</main>
+</div>
+</div>
+<dialog id="postModal"><h2 id="modalTitle"></h2><p id="modalMeta"></p><p id="modalText"></p><button class="btn" id="closeModal">Đóng</button></dialog>
+<footer class="return"><div class="container"><a href="../index.html">← Quay lại JavaScript Labs</a> · Nguyễn Thị Xuân Mai · Lab 08</div></footer>
+<script src="../js/travel-data.js"></script>
+<script>
 (function(){
-'use strict';
-const postsData=typeof posts!=='undefined'?posts:[],continentData=typeof continents!=='undefined'?continents:[],countryData=typeof countries!=='undefined'?countries:[];
-const postsBox=document.getElementById('postlist'),status=document.getElementById('status'),detail=document.getElementById('detail'),pages=document.getElementById('pages'),search=document.getElementById('search');
-let page=1;const perPage=2;const selected={continent:'',country:''};const mk=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
-function sidebar(id,values,key){const ul=document.getElementById(id);['Tất cả',...values].forEach((name,i)=>{const li=mk('li'),btn=mk('button',i===0?'active':'',name);btn.type='button';btn.addEventListener('click',()=>{selected[key]=i===0?'':name;ul.querySelectorAll('button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');page=1;render();});li.append(btn);ul.append(li);});}
-sidebar('continents',continentData,'continent');sidebar('countries',countryData,'country');
-function filtered(){const term=search.value.trim().toLowerCase();return postsData.filter(p=>[p.title,p.user,p.excerpt].join(' ').toLowerCase().includes(term));}
-function showDetails(p){detail.replaceChildren();detail.append(mk('h2','',p.title),mk('p','meta',p.user+' · '+p.postdate),mk('p','',p.excerpt));const close=mk('button','button','Đóng chi tiết');close.addEventListener('click',()=>{detail.hidden=true;});detail.append(close);detail.hidden=false;detail.focus();detail.scrollIntoView({behavior:'smooth',block:'nearest'});}
-function render(){const matches=filtered(),totalPages=Math.max(1,Math.ceil(matches.length/perPage));page=Math.min(page,totalPages);postsBox.replaceChildren();pages.replaceChildren();status.textContent=matches.length+' bài đăng từ dữ liệu JavaScript'+(selected.country||selected.continent?' · Danh mục được chọn chỉ dùng để minh họa vì dữ liệu mẫu không có trường quốc gia/châu lục.':'');
-matches.slice((page-1)*perPage,page*perPage).forEach(p=>{const article=mk('article','post'),img=mk('img'),body=mk('div');img.src='../images/travel/'+p.thumb;img.alt=p.title;img.loading='lazy';const h=mk('h2','',p.title),meta=mk('div','meta','Posted by '+p.user+' · '+p.postdate),excerpt=mk('p','',p.excerpt),btn=mk('button','read','Read more →');btn.addEventListener('click',()=>showDetails(p));body.append(h,meta,excerpt,btn);article.append(img,body);postsBox.append(article);});
-if(!matches.length)postsBox.append(mk('p','status','Không tìm thấy bài đăng phù hợp.'));
-for(let n=1;n<=totalPages;n++){const b=mk('button',n===page?'active':'',String(n));b.type='button';b.setAttribute('aria-label','Trang '+n);if(n===page)b.setAttribute('aria-current','page');b.addEventListener('click',()=>{page=n;render();document.getElementById('postlist').scrollIntoView({behavior:'smooth'});});pages.append(b);}detail.hidden=true;}
-search.addEventListener('input',()=>{page=1;render();});render();
+"use strict";
+var listing = typeof posts !== "undefined" ? posts : [];
+var cont = typeof continents !== "undefined" ? continents : [];
+var count = typeof countries !== "undefined" ? countries : [];
+var list=document.getElementById("postlist"),pages=document.getElementById("pagination");
+var modal=document.getElementById("postModal");
+function make(tag,text,cls){var el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
+function putSidebar(id,names,initial){var ul=document.getElementById(id);names.forEach(function(name,i){var li=make("li"),b=make("button",name);b.type="button";if(name===initial)b.className="selected";b.addEventListener("click",function(){ul.querySelectorAll("button").forEach(function(x){x.classList.remove("selected");});b.classList.add("selected");});li.appendChild(b);ul.appendChild(li);});}
+putSidebar("continents",cont,"");putSidebar("countries",count,"Canada");
+function openPost(post){document.getElementById("modalTitle").textContent=post.title;document.getElementById("modalMeta").textContent="Posted by "+post.user+" · "+post.postdate;document.getElementById("modalText").textContent=post.excerpt;if(modal.showModal)modal.showModal();else modal.setAttribute("open","");}
+document.getElementById("closeModal").addEventListener("click",function(){if(modal.close)modal.close();else modal.removeAttribute("open");});
+function render(){
+list.replaceChildren();
+listing.forEach(function(post){var article=make("article",undefined,"post"),imageWrap=make("div",undefined,"post-image"),image=make("img"),body=make("div",undefined,"post-body"),heading=make("h2",post.title),author=make("div",undefined,"details"),writer=make("span","Posted by "+post.user),date=make("span",post.postdate),excerpt=make("p",post.excerpt,"excerpt"),btn=make("button","Read more", "btn");image.src="../images/travel/"+post.thumb;image.alt=post.title;image.loading="lazy";btn.addEventListener("click",function(){openPost(post);});author.append(writer,date);imageWrap.appendChild(image);body.append(heading,author,excerpt,btn);article.append(imageWrap,body);list.append(article);});
+if(listing.length===0){list.append(make("p","Không tải được bài viết. Hãy kiểm tra tệp ../js/travel-data.js."));}
+pages.replaceChildren();var previous=make("li"),p=make("button","«");p.disabled=true;previous.appendChild(p);pages.appendChild(previous);var current=make("li"),b=make("button","1","active");b.setAttribute("aria-current","page");current.appendChild(b);pages.appendChild(current);var next=make("li"),n=make("button","»");n.disabled=true;next.appendChild(n);pages.appendChild(next);
+}
+render();
 })();
-</script></body></html>
+</script>
+</body></html>
