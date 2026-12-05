@@ -47,6 +47,11 @@ for lab, number in (("08", 11), ("09", 8), ("10", 10)):
             exercise.mkdir(parents=True, exist_ok=True)
             original = originals.get(n)
             if not original:
+                if lab == "08" and n == 1:
+                    original = '<!doctype html><html><head><meta charset="utf-8"><title>Exercise 8.1</title></head><body><h1>Enabling / Disabling JavaScript</h1><p id="jsstatus">JavaScript is disabled.</p><noscript>JavaScript has been disabled.</noscript></body></html>'
+                else:
+                    original = originals.get(2 if lab == "08" else 5 if lab == "09" else 1)
+            if not original:
                 continue
             if "<head>" in original:
                 original = original.replace("<head>", '<head><base href="../">', 1)
@@ -56,6 +61,15 @@ for lab, number in (("08", 11), ("09", 8), ("10", 10)):
                 original = re.sub(
                     r'<script\s+src="https?://code\.jquery\.com/jquery-3\.1\.0\.min\.js"\s*></script>',
                     '<script src="js/jquery-3.1.1.min.js"></script>', original, flags=re.I)
+            # Keep exercise scripts from the textbook, and add the student's solution.
+            # The book's HTML is placed under ExerciseXX while assets remain under LabXX.
+            if lab == "10" and "js/jquery-3.1.1.min.js" not in original:
+                original = original.replace("</head>", '<script src="js/jquery-3.1.1.min.js"></script></head>')
+            solution = f'<script src="js/solution{n:02d}.js"></script>'
+            if "</body>" in original:
+                original = original.replace("</body>", solution + "</body>")
+            else:
+                original += solution
             (exercise / "walkthrough.html").write_text(original, encoding="utf-8")
             main = exercise / "index.html"
             if main.exists():
