@@ -6,8 +6,16 @@
     <link rel="stylesheet" href="css/popover.css">
     
     <script src="js/jquery-3.1.1.min.js"></script>    
-    <script type="text/javascript" language="javascript" src="js/lab10-walkthrough07.js"></script>      
+    <script type="text/javascript" src="js/lab10-walkthrough07.js?v=20261206-preview"></script>      
     
+    <style>
+      /* Exercise 10.7: source thumbnails and floating preview */
+      main { padding: 8px 12px; }
+      main figure { margin: 0 0 10px; width: 90px; }
+      main figure img { display: block; width: 90px; height: 90px; object-fit: cover; cursor: pointer; }
+      #preview { z-index: 100; max-width: min(400px, 70vw); pointer-events: none; box-shadow: 0 3px 14px rgba(0,0,0,.24); }
+      #preview img { display: block; width: 380px; max-width: 100%; height: auto; }
+    </style>
 </head>
 <body >
 
