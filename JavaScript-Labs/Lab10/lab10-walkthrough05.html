@@ -6,22 +6,30 @@
     <link rel="stylesheet" href="css/lab10.css">
     
     <script src="js/jquery-3.1.1.min.js"></script>    
-    <script type="text/javascript" src="js/lab10-walkthrough05.js?v=20261206-imagefix"></script>
+    <script type="text/javascript" src="js/lab10-walkthrough05.js?v=20261206-two-placements"></script>
 <script>
-/* Fallback runs only if the external script did not insert the image. */
+/* Independent fallback: show both image placements if the external JS does not load. */
 (function () {
-    function ensureImage() {
+    function ensureImages() {
         var panel = document.querySelector(".panel");
-        if (panel && !panel.querySelector("img.lab10-artwork")) {
-            var img = document.createElement("img");
-            img.src = "images/art/thumbs/13030.jpg";
-            img.alt = "Artwork 13030";
-            img.className = "lab10-artwork";
-            panel.appendChild(img);
+        if (!panel) return;
+        if (!panel.querySelector(".lab10-artwork-inside")) {
+            var inside = document.createElement("img");
+            inside.src = "images/art/thumbs/13030.jpg";
+            inside.alt = "Artwork inside panel";
+            inside.className = "lab10-artwork lab10-artwork-inside";
+            panel.appendChild(inside);
+        }
+        if (!panel.nextElementSibling || !panel.nextElementSibling.classList.contains("lab10-artwork-below")) {
+            var below = document.createElement("img");
+            below.src = "images/art/thumbs/13030.jpg";
+            below.alt = "Artwork below panel";
+            below.className = "lab10-artwork-below";
+            panel.insertAdjacentElement("afterend", below);
         }
     }
-    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ensureImage);
-    else ensureImage();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ensureImages);
+    else ensureImages();
 })();
 </script>      
     
@@ -37,6 +45,7 @@
           height: 85px;
           object-fit: cover;
       }
+      img.lab10-artwork-below { display: block; width: 75px; height: 75px; object-fit: cover; margin: 6px 0 0 0; }
     </style>
 </head>
 <body >
