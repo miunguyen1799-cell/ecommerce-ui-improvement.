@@ -1,1 +1,30 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exercise 8.8 — JavaScript Functions & Variable Scope</title><link rel="stylesheet" href="css/lab08-custom.css"><script src="js/lab08-walkthrough08.js"></script></head><body><main><nav><a href="index.html">← Trang chủ JavaScript Labs</a><a href="lab08-exercise01.html">Bài 8.1</a><a href="lab08-exercise03.html">Bài 8.3</a><a href="lab08-exercise05.html">Bài 8.5</a><a href="lab08-walkthrough09.html">Bài tiếp →</a></nav><header><small>LAB 08 · EXERCISE 8.8</small><h1>JavaScript Functions & Variable Scope</h1><p>Nguyễn Thị Xuân Mai · MSSV 882020349</p></header><section class="panel"><h2>Mô tả thực hiện</h2><p>Tạo hàm outputBox(num) trả về chuỗi HTML; gọi hàm năm lần và kiểm tra phạm vi biến box.</p></section><section class="panel"><h2>Kết quả chạy JavaScript</h2><div class="demo"><script>for(var count=1;count<6;count++){document.write(outputBox(count));}</script><p><button id="scope-demo" type="button">Kiểm tra biến cục bộ box</button></p><p id="scope-result"></p><script>document.getElementById("scope-demo").addEventListener("click",function(){document.getElementById("scope-result").textContent=demonstrateLocalScope();});</script></div></section><section class="panel"><h2>Nhận xét</h2><p>Em dùng tham số num tạo năm khối DIV với id riêng. Biến box khai báo bằng var bên trong hàm không thể truy cập từ ngoài, còn boxClass là biến toàn cục.</p></section><footer>Exercise 8.8 · <a href="index.html">Quay lại danh sách</a></footer></main></body></html>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exercise 8.8 - JavaScript Functions & Variable Scope</title>
+  <link rel="stylesheet" href="css/lab08.css">
+  <style>
+    body { margin: 8px; background: white; color: black; font: 18px "Times New Roman", Times, serif; }
+    .movingDiv { box-sizing: border-box; display: inline-flex; position: static;
+      align-items: center; justify-content: center; width: 136px; height: 88px;
+      margin: 0 8px 0 10px; padding: 4px 6px; border: 1px solid black;
+      line-height: normal; vertical-align: top; white-space: nowrap; }
+    footer { margin-top: 24px; }
+    footer em { color: red; font-style: italic; }
+  </style>
+  <script src="Lab08/js/lab08-walkthrough08.js"></script>
+</head>
+<body>
+  <header><h1>Many DIVs to illustrate</h1></header>
+  <script>
+    // add function calls here
+    for (var count = 1; count < 6; count++) {
+      document.write(outputBox(count));
+    }
+    console.log(typeof box);
+  </script>
+  <footer><p><em>Copyright &copy; 2015</em></p></footer>
+</body>
+</html>
