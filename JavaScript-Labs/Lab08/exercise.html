@@ -2,11 +2,11 @@
 <html lang="vi">
 <head>
     <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lab 08 — Travel Posts | Nguyễn Thị Xuân Mai</title>  
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Lab 08 | Travel Posts — Nguyễn Thị Xuân Mai</title>  
 	
     <!-- Latest compiled and minified CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/lab08-bootstrap-local.css">
     <link rel="stylesheet" href="../css/theme.css">    
     
     <script type="text/javascript" language="javascript" src="../js/travel-data.js"></script>    
@@ -35,7 +35,7 @@
            <!-- replace list with function call --> 
            <ul class="list-group">                                        
               <li class="list-group-item"><a href="#">Bahamas</a></li>
-              <li class="list-group-item active"><a href="#country-Canada">Canada</a></li>
+              <li class="list-group-item active">Canada</li>
               <li class="list-group-item"><a href="#">Germany</a></li>
               <li class="list-group-item"><a href="#">Ghana</a></li>
               <li class="list-group-item"><a href="#">Greece</a></li>
@@ -55,7 +55,6 @@
            <li class="active">Posts</li>
          </ol>          
       
-         <div class="alert alert-info" id="selectionInfo" role="status" aria-live="polite" style="display:none"></div>
          <div class="jumbotron" id="postJumbo">
            <h1>Posts</h1>
            <p>Read other travellers' posts ... or create your own.</p>
@@ -66,9 +65,9 @@
          <div class="postlist" id="posts-list">
          
            <!-- replace each of these three rows with a function call -->
-           <div class="row travel-post">
+           <div class="row">
                <div class="col-md-2"> 
-                  <a href="#post-1" data-post-id="1" class=""><img src="../images/travel/6592294487.jpg" alt="Calgary in the Snow" class="img-thumbnail"/></a>
+                  <a href="#post-1" data-post="1" class=""><img src="../images/travel/6592294487.jpg" alt="Calgary in the Snow" class="img-thumbnail"/></a>
                </div>
                <div class="col-md-10"> 
                   <h2>Calgary in the Snow</h2>
@@ -79,14 +78,14 @@
                   <p class="excerpt">
                   In December of 2011, I was lucky/unfortunate enough to have the opportunity to fly to chilly Calgary in Western Canada for a week-long conference. 
                   </p>
-                  <p><a href="#post-1" data-post-id="1" class="btn btn-primary btn-sm">Read more</a></p>
+                  <p><a href="#post-1" data-post="1" class="btn btn-primary btn-sm">Read more</a></p>
                </div>
            </div>
            <hr/>
            
-           <div class="row travel-post">
+           <div class="row">
                <div class="col-md-2"> 
-                  <a href="#post-3" data-post-id="3" class=""><img src="../images/travel/6114904363.jpg" alt="Mountain Climbing" class="img-thumbnail"/></a>
+                  <a href="#post-3" data-post="3" class=""><img src="../images/travel/6114904363.jpg" alt="Mountain Climbing" class="img-thumbnail"/></a>
                </div>
                <div class="col-md-10"> 
                   <h2>Mountain Climbing</h2>
@@ -97,14 +96,14 @@
                   <p class="excerpt">
                   The highlight of our last trip to Canada was a climb up Sulpher Mountain just outside of Banff. I'd like to say that it was so difficult that we required crampons, pitons, and screamers but that would be stretching the truth for sure.
                   </p>
-                  <p><a href="#post-3" data-post-id="3" class="btn btn-primary btn-sm">Read more</a></p>
+                  <p><a href="#post-3" data-post="3" class="btn btn-primary btn-sm">Read more</a></p>
                </div>
            </div>
            <hr/>
 
-           <div class="row travel-post">
+           <div class="row">
                <div class="col-md-2"> 
-                  <a href="#post-9" data-post-id="9" class=""><img src="../images/travel/5856697109.jpg" alt="Nova Scotia" class="img-thumbnail"/></a>
+                  <a href="#post-9" data-post="9" class=""><img src="../images/travel/5856697109.jpg" alt="Nova Scotia" class="img-thumbnail"/></a>
                </div>
                <div class="col-md-10"> 
                   <h2>Nova Scotia</h2>
@@ -115,82 +114,71 @@
                   <p class="excerpt">
                   The steamer Mongolia, belonging to the Peninsular and Oriental Company, built of iron, of two thousand eight hundred tons burden, and five hundred horse-power, was due at eleven o'clock a.m. on Wednesday, the 9th of October, at Suez. 
                   </p>
-                  <p><a href="#post-9" data-post-id="9" class="btn btn-primary btn-sm">Read more</a></p>
+                  <p><a href="#post-9" data-post="9" class="btn btn-primary btn-sm">Read more</a></p>
                </div>
            </div>          
          </div>
         
-      <nav aria-label="Điều hướng bài đăng"><ul class="pagination" id="postPages">
-        <li class="active"><a href="#posts-list" data-page="all">Tất cả</a></li>
-        <li><a href="#posts-list" data-page="1">1</a></li>
-        <li><a href="#posts-list" data-page="2">2</a></li>
-        <li><a href="#posts-list" data-page="3">3</a></li>
-      </ul></nav>
-      <p class="text-muted small">Có 3 bài viết trong dữ liệu thầy cung cấp. Chọn trang 1–3 để xem từng bài hoặc “Tất cả” để xem cùng lúc.</p>
-            </div>  <!-- end main content column -->
+      <!-- replace pagination with function call -->
+      <ul class="pagination">
+<li class="active"><a href="#posts-list" data-show="all">All</a></li>
+<li><a href="#posts-list" data-show="1">1</a></li>
+<li><a href="#posts-list" data-show="2">2</a></li>
+<li><a href="#posts-list" data-show="3">3</a></li>
+</ul>
+      
+      </div>  <!-- end main content column -->
    </div>  <!-- end main content row -->
 </div>   <!-- end main content container -->  
     
-<div class="modal fade" id="postDetail" tabindex="-1" role="dialog" aria-labelledby="postDetailTitle">
- <div class="modal-dialog" role="document"><div class="modal-content">
-  <div class="modal-header"><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button><h4 class="modal-title" id="postDetailTitle"></h4></div>
-  <div class="modal-body"><p id="postDetailInfo"></p><p id="postDetailExcerpt"></p></div>
-  <div class="modal-footer"><button type="button" class="btn btn-default" data-dismiss="modal">Đóng</button></div>
- </div></div>
+<div class="modal-lightbox" id="postDetails" role="dialog" aria-modal="true" aria-labelledby="postTitle" hidden>
+ <div class="modal-content">
+ <button type="button" id="closePost" class="modal-close" aria-label="Đóng">×</button>
+ <h2 id="postTitle"></h2><p id="postInfo"></p><p id="postExcerpt"></p>
+ <button type="button" class="btn btn-primary" id="closePost2">Đóng</button>
+ </div>
 </div>
-<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+<div class="footer-note"><a href="../index.html">← Trở lại danh sách JavaScript Labs</a> · Nguyễn Thị Xuân Mai</div>
 <script>
-(function () {
-  var sourcePosts = typeof posts !== "undefined" ? posts : [];
-  document.querySelectorAll("[data-post-id]").forEach(function (link) {
-    link.addEventListener("click", function (event) {
-      event.preventDefault();
-      var id = Number(this.getAttribute("data-post-id"));
-      var post = sourcePosts.find(function (item) { return item.id === id; });
-      if (!post) return;
-      document.getElementById("postDetailTitle").textContent = post.title;
-      document.getElementById("postDetailInfo").textContent = "Posted by " + post.user + " · " + post.postdate;
-      document.getElementById("postDetailExcerpt").textContent = post.excerpt;
-      if (window.jQuery && jQuery.fn.modal) jQuery("#postDetail").modal("show");
-      else { document.getElementById("postDetail").style.display="block"; document.getElementById("postDetail").classList.add("in"); }
-    });
+(function(){
+ var allPosts=typeof posts!=="undefined"?posts:[];
+ var modal=document.getElementById("postDetails");
+ function closeModal(){ modal.hidden=true; }
+ document.getElementById("closePost").addEventListener("click",closeModal);
+ document.getElementById("closePost2").addEventListener("click",closeModal);
+ modal.addEventListener("click",function(e){if(e.target===modal)closeModal();});
+ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal();});
+ document.querySelectorAll("[data-post]").forEach(function(a){
+   a.addEventListener("click",function(e){
+     e.preventDefault();
+     var id=Number(a.getAttribute("data-post"));
+     var p=allPosts.find(function(x){return x.id===id;});
+     if(!p)return;
+     document.getElementById("postTitle").textContent=p.title;
+     document.getElementById("postInfo").textContent="Posted by "+p.user+" · "+p.postdate;
+     document.getElementById("postExcerpt").textContent=p.excerpt;
+     modal.hidden=false;
+     document.getElementById("closePost").focus();
+   });
+ });
+ var rows=document.querySelectorAll(".postlist > .row"), lines=document.querySelectorAll(".postlist > hr");
+ document.querySelectorAll("[data-show]").forEach(function(a){
+  a.addEventListener("click",function(){
+   var page=this.getAttribute("data-show");
+   rows.forEach(function(r,i){r.style.display=page==="all"||Number(page)===i+1?"":"none";});
+   lines.forEach(function(line){line.style.display=page==="all"?"":"none";});
+   document.querySelectorAll(".pagination li").forEach(function(li){li.classList.remove("active");});
+   this.parentElement.classList.add("active");
   });
-  if (!window.jQuery || !jQuery.fn.modal) {
-    document.querySelectorAll("#postDetail [data-dismiss=modal]").forEach(function (btn) {
-      btn.addEventListener("click", function(){ var modal=document.getElementById("postDetail"); modal.style.display="none"; modal.classList.remove("in"); });
-    });
-  }
-  // Liên kết danh mục: hiển thị lựa chọn thật, không giả lập lọc bài vì dữ liệu thiếu country/continent.
-  var selectionInfo = document.getElementById("selectionInfo");
-  document.querySelectorAll(".panel .list-group a").forEach(function(link) {
-    var value = link.textContent.trim();
-    var group = link.closest(".panel").querySelector(".panel-heading").textContent.trim();
-    var prefix = group === "Continents" ? "continent-" : "country-";
-    link.setAttribute("href", "#" + prefix + encodeURIComponent(value).replace(/%20/g, "-"));
-    link.addEventListener("click", function (event) {
-      event.preventDefault();
-      var list = link.closest(".list-group");
-      list.querySelectorAll("li").forEach(function (li) { li.classList.remove("active"); });
-      link.parentElement.classList.add("active");
-      selectionInfo.style.display = "block";
-      selectionInfo.textContent = group + ": " + value + ". Đã chọn danh mục. Các bài đăng gốc không có trường châu lục/quốc gia, nên danh sách bài viết được giữ nguyên.";
-      window.location.hash = prefix + encodeURIComponent(value).replace(/%20/g, "-");
-    });
+ });
+ document.querySelectorAll(".list-group-item a[href='#']").forEach(function(a){
+  a.addEventListener("click",function(e){
+    e.preventDefault();
+    var ul=a.closest(".list-group");
+    ul.querySelectorAll("li").forEach(function(li){li.classList.remove("active");});
+    a.closest("li").classList.add("active");
   });
-  // Phân trang 3 bài có dữ liệu thật, không tạo liên kết trống tới trang 4–9.
-  var postRows = document.querySelectorAll(".postlist > .travel-post");
-  var postSeparators = document.querySelectorAll(".postlist > hr");
-  function pageChange(selected) {
-    postRows.forEach(function(row, i) { row.style.display = selected === "all" || Number(selected) === i + 1 ? "" : "none"; });
-    postSeparators.forEach(function(hr) { hr.style.display = selected === "all" ? "" : "none"; });
-    document.querySelectorAll("#postPages li").forEach(function(li) {
-      li.classList.toggle("active", li.querySelector("a").getAttribute("data-page") === selected);
-    });
-  }
-  document.querySelectorAll("#postPages a").forEach(function(anchor) {
-    anchor.addEventListener("click", function () { pageChange(anchor.getAttribute("data-page")); });
-  });
+ });
 })();
 </script>
 </body>
