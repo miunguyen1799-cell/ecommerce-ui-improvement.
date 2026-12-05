@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Exercise 8.8 - JavaScript Functions &amp; Variable Scope</title>
+    <link rel="stylesheet" href="../css/lab08.css">
+    <style>
+      body { margin: 8px; background: #fff; color: #000; font: 18px "Times New Roman", Times, serif; }
+      .movingDiv {
+        box-sizing: border-box; display: inline-flex; align-items: center;
+        justify-content: center; position: static; width: 136px; height: 88px;
+        margin: 0 8px 0 10px; padding: 4px 6px; border: 1px solid #000;
+        line-height: normal; vertical-align: top; white-space: nowrap;
+      }
+      footer { margin-top: 24px; }
+      footer em { color: red; font-style: italic; }
+    </style>
+    <script src="js/lab08-walkthrough08.js"></script>
+</head>
+<body>
+    <header><h1>Many DIVs to illustrate</h1></header>
+    <script>
+      // add function calls here
+      for (var count = 1; count < 6; count++) {
+          document.write(outputBox(count));
+      }
+      console.log(typeof box);
+    </script>
+    <footer><p><em>Copyright &copy; 2015</em></p></footer>
+</body>
+</html>
