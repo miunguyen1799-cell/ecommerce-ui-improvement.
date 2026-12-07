@@ -6,12 +6,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#29213e;--muted:#706981;--primary:#7a4ac8;--primary-deep:#51318e;--rose:#d67a92;--pine:#426b62;--gold:#b89052;--bg:#fbf8ff;--line:#e9e1f0;--radius:24px}
+:root{--ink:#29213e;--muted:#706981;--primary:#7a4ac8;--primary-deep:#51318e;--rose:#d67a92;--pine:#426b62;--gold:#b89052;--bg:#efe6fb;--line:#e1d3ef;--radius:24px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:105px}
-body{margin:0;min-width:320px;color:var(--ink);font:15px/1.85 "Be Vietnam Pro","Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse at 8% 4%,#ffe9ef 0,transparent 35%),radial-gradient(ellipse at 90% 20%,#e8e1ff 0,transparent 38%),linear-gradient(165deg,#fffcff 0%,#f8f4ff 47%,#fff7f9 100%);overflow-x:hidden}
+body{margin:0;min-width:320px;color:var(--ink);font:15px/1.85 "Be Vietnam Pro","Segoe UI",Arial,sans-serif;background:radial-gradient(ellipse at 8% 6%,#f6dbf6 0,transparent 38%),radial-gradient(ellipse at 92% 23%,#d9c6f4 0,transparent 43%),radial-gradient(ellipse at 52% 77%,#e7d9fa 0,transparent 46%),linear-gradient(155deg,#ede0f7 0%,#e3d6f7 49%,#f3e4f8 100%);overflow-x:hidden}
 a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}h1,h2,h3,p{margin-top:0}
 .wrap{width:min(1190px,calc(100% - 46px));margin:auto}
-.page-glow{pointer-events:none;position:fixed;z-index:-1;inset:0;background:radial-gradient(circle at 50% 70%,#ffffff77 0,transparent 42%)}
+.page-glow{pointer-events:none;position:fixed;z-index:-1;inset:0;background:radial-gradient(circle at 50% 70%,#ffffff36 0,transparent 43%)}
 .topnav{position:sticky;top:0;z-index:40;background:#ffffffd9;border-bottom:1px solid #ffffffd9;backdrop-filter:blur(18px);box-shadow:0 8px 35px #68548c0a}
 .navinner{display:flex;justify-content:space-between;align-items:center;gap:22px;min-height:82px}
 .logo{font-size:14px;font-weight:800;display:flex;align-items:center;gap:11px;white-space:nowrap}.logo>span:last-child span{color:var(--primary)}
@@ -97,8 +97,8 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 .footer .wrap{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}
 .textlink:hover{color:#f3c8dc}
 .snow-layer{position:fixed;inset:0;z-index:60;pointer-events:none;overflow:hidden}
-.snowflake{position:absolute;top:-24px;left:var(--x);color:#fff;opacity:0;text-shadow:0 0 4px #8b73b670;font-size:var(--size);animation:snowfall var(--duration) linear var(--delay) infinite}
-@keyframes snowfall{0%{transform:translate3d(0,-35px,0) rotate(0);opacity:0}12%{opacity:.72}80%{opacity:.6}100%{transform:translate3d(var(--drift),110vh,0) rotate(180deg);opacity:0}}
+.snowflake{position:absolute;top:-24px;left:var(--x);color:#fff;opacity:0;text-shadow:0 1px 5px #6e49ab7a,0 0 2px #6343a780;font-size:var(--size);filter:drop-shadow(0 0 1px #ac93d2);animation:snowfall var(--duration) linear var(--delay) infinite}
+@keyframes snowfall{0%{transform:translate3d(0,-35px,0) rotate(0);opacity:0}12%{opacity:.92}80%{opacity:.82}100%{transform:translate3d(var(--drift),110vh,0) rotate(180deg);opacity:0}}
 @media(max-width:1040px){.herogrid{gap:26px}.labgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.labcard:first-child{grid-column:1/-1}.navlinks a{padding:7px 8px}}
 @media(max-width:760px){.wrap{width:min(100% - 30px,650px)}.navinner{flex-direction:column;align-items:flex-start;padding:12px 0;gap:8px}.navlinks{justify-content:flex-start;gap:4px}.navlinks a{font-size:11px;padding:6px 8px}.hero{padding:45px 0 34px}.herogrid,.feature,.shop{grid-template-columns:1fr}.herogrid{gap:27px}.portrait{min-height:340px}.avatar-frame{width:230px}.hero h1{font-size:clamp(36px,8vw,55px)}.section{padding:32px 0}.sectionhead{display:block}.sectionhead p{margin-top:12px}.labgrid,.skillgrid{grid-template-columns:1fr}.labcard:first-child{grid-column:auto}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{padding:25px}.reflection{padding:25px}.footer{margin-top:30px}}
 @media(max-width:440px){.products{grid-template-columns:1fr}.portrait{min-height:305px}.avatar-frame{width:210px}.floating{font-size:10px;padding:9px}.one{top:32px;right:10px}.two{left:10px;bottom:33px}.gift-seal{right:12px;bottom:10px}.info span{font-size:11px}.btn{width:100%}.footer .wrap{display:block}.footer .wrap span{display:block;margin-bottom:10px}}
