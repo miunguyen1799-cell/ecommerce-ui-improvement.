@@ -1,4 +1,4 @@
-# readme.md – JavaScript Labs 08, 09, 10
+# JavaScript Labs 08, 09, 10 — README
 
 ## 1. Thông tin bài thực hành
 
