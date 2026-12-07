@@ -10,7 +10,7 @@
 - **Mã nguồn bài thực hành:** [JavaScript-Labs](./JavaScript-Labs/)
 - **Portfolio (GitHub Pages):** https://miunguyen1799-cell.github.io/ecommerce-ui-improvement./JavaScript-Labs/index.html
 
-## 2. Công cụ AI và phạm vi hỗ trợ
+## 2. Công cụ và phạm vi hỗ trợ
 
 Trong quá trình xây dựng, chỉnh sửa và trình bày các bài thực hành, em sử dụng **ChatGPT (OpenAI)** để hỗ trợ:
 
@@ -20,7 +20,7 @@ Trong quá trình xây dựng, chỉnh sửa và trình bày các bài thực h�
 - Hỗ trợ tổ chức thư mục, rà soát tài nguyên bị trùng và kiểm tra đường dẫn trên GitHub.
 - Hỗ trợ thiết kế trang portfolio `JavaScript-Labs/index.html` và viết lại phần tổng kết cho dễ hiểu.
 
-**Phạm vi:** AI là công cụ hỗ trợ. Nội dung và kết quả bài nộp được sinh viên đọc hiểu, chạy thử và chịu trách nhiệm kiểm tra lại.
+**Phạm vi:** AI là công cụ hỗ trợ. Nội dung và kết quả bài nộp được em đọc hiểu, chạy thử và chịu trách nhiệm kiểm tra lại.
 
 ## 3. Yêu cầu và cách thực hiện trang chủ `JavaScript-Labs/index.html`
 
