@@ -114,9 +114,17 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 
 .product-description{display:block!important;font-size:13px;line-height:1.8;color:#675b77;margin:8px 0 13px;min-height:70px;font-weight:400}
 @media(max-width:760px){.product-description{min-height:0}}
+
+/* Add CSS Advanced Lab 07 as a continuation; the original three cards retain their layout. */
+.lab07card{grid-column:1/-1;background:linear-gradient(135deg,#ffffffed,#faf4ffed)}
+.lab07card .lab07-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:23px;row-gap:0}
+.lab07card .lab07-list li{min-width:0}
+.lab07-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:1040px){.lab07card .lab07-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.lab07card .lab07-list{grid-template-columns:1fr}}
 </style>
 </head><body><div class="page-glow" aria-hidden="true"></div><div class="snow-layer" id="snow-layer" aria-hidden="true"></div>
-<header class="topnav"><nav class="navinner wrap" aria-label="Điều hướng chính"><a class="logo" href="#home"><span class="mark">XM</span><span>Xuân Mai <span style="color:var(--primary)">/ JS Labs</span></span></a><div class="navlinks"><a href="#about">Giới thiệu</a><a href="Lab08/exercise.html">Mở Lab 08</a><a href="#labs">Danh sách bài</a><a href="#skills">Kiến thức</a><a href="#store">Ứng dụng TMĐT</a><a href="../CSS-CoBan/">CSS Lab 04</a></div></nav></header>
+<header class="topnav"><nav class="navinner wrap" aria-label="Điều hướng chính"><a class="logo" href="#home"><span class="mark">XM</span><span>Xuân Mai <span style="color:var(--primary)">/ JS Labs</span></span></a><div class="navlinks"><a href="#about">Giới thiệu</a><a href="#lab07">Lab 07 · CSS</a><a href="Lab08/exercise.html">Mở Lab 08</a><a href="#labs">Danh sách bài</a><a href="#skills">Kiến thức</a><a href="#store">Ứng dụng TMĐT</a><a href="../CSS-CoBan/">CSS Lab 04</a></div></nav></header>
 <main>
 <section class="hero" id="home"><div class="wrap herogrid"><div class="hero-copy">
 <span class="eyebrow">✦ UEH · Portfolio học tập mùa đông</span>
@@ -131,7 +139,7 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 </div></div></section>
 <section class="section" id="about"><div class="wrap"><div class="sectionhead"><div><span class="eyebrow">01 / Giới thiệu</span><h2>Học từ những bài thực hành</h2></div><p>Ghi chép quá trình làm Lab bằng những kết quả có thể mở và kiểm tra trực tiếp trên trình duyệt.</p></div>
 <div class="feature"><div><span class="eyebrow" style="color:#d6c6ff">Learning journal</span><h3>JavaScript trong phát triển ứng dụng TMĐT</h3><p>Trong học phần này, em tìm hiểu cú pháp JavaScript, tổ chức mã nguồn, xử lý sự kiện và các thao tác với nội dung trang web. Em muốn trình bày từng bài rõ ràng, có ví dụ thực thi và liên hệ đến tình huống mua sắm trực tuyến.</p></div><div class="snippet"><div><span style="color:#fbbcaf">const</span> student = {</div><div>&nbsp; name: <span style="color:#b6e9d0">"Xuân Mai"</span>,</div><div>&nbsp; course: <span style="color:#b6e9d0">"JavaScript Labs"</span>,</div><div>&nbsp; practice: [8, 9, 10]</div><div>};</div><div>console.log(student);</div></div></div></div></section>
-<section class="section" id="labs"><div class="wrap"><div class="sectionhead"><div><span class="eyebrow">02 / Chương trình thực hành</span><h2>Danh sách JavaScript Labs</h2></div><p>Chọn Lab 08, Lab 09 hoặc Lab 10 để truy cập trực tiếp các Exercise đã thực hành. Mỗi bài có liên kết để mở kết quả trên trình duyệt.</p></div>
+<section class="section" id="labs"><div class="wrap"><div class="sectionhead"><div><span class="eyebrow">02 / Chương trình thực hành</span><h2>Danh sách bài Lab</h2></div><p>Chọn Lab 07, 08, 09 hoặc 10 để truy cập trực tiếp các Exercise đã thực hành. Mỗi bài có liên kết để mở kết quả trên trình duyệt.</p></div>
 <div class="labgrid"><article class="labcard"><span class="chip">LAB 08 · 11 EXERCISES</span><h3><a href="Lab08/exercise.html" title="Mở trực tiếp giao diện Travel Posts">Language Foundations ↗</a></h3><p>JavaScript 1: Language Foundations · Thực hành từ tệp gốc của giảng viên.</p><ul class="exercise"><li><a href="Lab08/exercise.html"><span><b>EX</b> Bài tập tổng hợp Lab 08 — Travel Posts</span><span aria-hidden="true">↗</span></a></li><li><a href="lab08-exercise01.html"><span><b>8.1</b> Enabling/Disabling JavaScript</span><span aria-hidden="true">↗</span></a></li>
 <li><a href="Lab08/lab08-walkthrough02.html"><span><b>8.2</b> Embedded JavaScript</span><span aria-hidden="true">↗</span></a></li>
 <li><a href="Lab08/lab08-exercise03.html"><span><b>8.3</b> External JavaScript</span><span aria-hidden="true">↗</span></a></li>
@@ -164,7 +172,26 @@ a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:poi
 <li><a href="Lab10/lab10-walkthrough08.html"><span><b>10.8</b> Custom Animation</span><span aria-hidden="true">↗</span></a></li>
 <li><a href="Lab10/lab10-walkthrough09.html"><span><b>10.9</b> AJAX Requests</span><span aria-hidden="true">↗</span></a></li>
 <li><a href="Lab10/lab10-walkthrough10.html"><span><b>10.10</b> AJAX Content</span><span aria-hidden="true">↗</span></a></li>
-</ul></article></div></div></section>
+</ul></article>
+<article class="labcard lab07card" id="lab07"><span class="chip">LAB 07 · CSS NÂNG CAO · 19 EXERCISES</span><h3><a href="../CSS-NangCao/Lab07/index.html">Advanced CSS: Layout ↗</a></h3><p>Document Flow, Positioning, Float, Responsive, Transforms, Transitions, Filters, Animations và Bootstrap. Bài thực hành tiếp nối, được bổ sung mà không thay đổi các Lab 08–10.</p><ul class="exercise lab07-list"><li><a href="../CSS-NangCao/Lab07/exercises/exercise01.html"><span><b>7.1</b> Document Flow</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise02.html"><span><b>7.2</b> Relative Positioning</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise03.html"><span><b>7.3</b> Absolute Positioning</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise04.html"><span><b>7.4</b> Stacking Using Z-Index</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise05.html"><span><b>7.5</b> Floating Elements</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise06.html"><span><b>7.6</b> Floating in a Container</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise07.html"><span><b>7.7</b> Floating Multiple Items</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise08.html"><span><b>7.8</b> Floating and Clearing</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise09.html"><span><b>7.9</b> Using Positioning</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise10.html"><span><b>7.10</b> Two-Column Layout</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise11.html"><span><b>7.11</b> Three-Column Layout</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise12.html"><span><b>7.12</b> Media Queries</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise13.html"><span><b>7.13</b> Setting the Viewport</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise14.html"><span><b>7.14</b> Transforms</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise15.html"><span><b>7.15</b> Transitions</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise16.html"><span><b>7.16</b> More Transitions</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise17.html"><span><b>7.17</b> Filters</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise18.html"><span><b>7.18</b> Animations</span><span aria-hidden="true">↗</span></a></li>
+<li><a href="../CSS-NangCao/Lab07/exercises/exercise19.html"><span><b>7.19</b> Using Bootstrap</span><span aria-hidden="true">↗</span></a></li></ul><div class="lab07-actions"><a class="btn fill" href="../CSS-NangCao/index.html">Mở portfolio Lab 07 ↗</a><a class="btn" href="../CSS-NangCao/Lab07/index.html">Danh sách 19 Exercise ↗</a></div></article></div></div></section>
 <section class="section" id="skills"><div class="wrap"><div class="sectionhead"><div><span class="eyebrow">03 / Kiến thức và kỹ năng</span><h2>Những điều em học được qua 3 Lab</h2></div><p>Mỗi Lab giúp em hiểu thêm một bước: viết JavaScript, tương tác với trang web rồi sử dụng jQuery để xử lý nhanh hơn.</p></div>
 <div class="skillgrid">
 <article class="skillcard"><span class="eyebrow">LAB 08 · JavaScript 1</span><h3>Kiến thức nền tảng</h3><p>Em biết cách nhúng JavaScript vào HTML; sử dụng biến, kiểu dữ liệu, điều kiện, vòng lặp và hàm. Em đã thực hành với String, Date, Array, Object, tạo nội dung bằng mã và dùng Browser Console để kiểm tra kết quả.</p></article>
