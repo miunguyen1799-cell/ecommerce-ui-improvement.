@@ -1,0 +1,1 @@
+.multi{transition:transform 1s ease-in-out,background-color .8s,box-shadow 1s}.hoverbox{display:grid;place-items:center;max-width:340px;min-height:180px;margin:auto;text-align:center;background:#c6b1ed;border-radius:15px;padding:24px}.multi:hover{transform:rotate(8deg) scale(1.09);background:#f5cada;box-shadow:0 22px 40px #74589955}

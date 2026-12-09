@@ -1,0 +1,1 @@
+.clearfix:after{content:"";display:block;clear:both}.cols-two aside{float:left;width:26%;padding:20px;background:#dac7f4;border-radius:15px}.cols-two article{margin-left:29%;padding:20px;background:#e5f4ed;border-radius:15px}@media(max-width:600px){.cols-two aside{float:none;width:auto}.cols-two article{margin:12px 0}}

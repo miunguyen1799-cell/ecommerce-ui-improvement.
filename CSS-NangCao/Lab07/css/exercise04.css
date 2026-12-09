@@ -1,0 +1,1 @@
+.stack{position:relative;height:300px}.layer{position:absolute;width:180px;height:120px;border-radius:18px;display:grid;place-items:center;font-weight:700}.a{top:25px;left:12%;z-index:1;background:#f3bfcf}.b{top:100px;left:34%;z-index:3;background:#bba1e9}.c{top:155px;left:54%;z-index:2;background:#b8e8d5}

@@ -1,0 +1,1 @@
+.filters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.filters figure{margin:0;padding:8px;border:1px solid #ebdff6;border-radius:14px}.filters img{width:100%;display:block}.filters figcaption{font:12px/1.8 monospace;overflow-wrap:anywhere}@media(max-width:650px){.filters{grid-template-columns:repeat(2,1fr)}}
