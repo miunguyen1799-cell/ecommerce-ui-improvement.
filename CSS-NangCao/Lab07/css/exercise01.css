@@ -1,1 +1,18 @@
-.inline{display:inline;padding:12px;background:#eadbff}.block{display:block;background:#d4f2e3;padding:14px;margin:12px 0}.inlineblock{display:inline-block;width:145px;height:72px;margin:7px;background:#f8d5e3;padding:14px}
+/* Exercise 7.1 — Document Flow (steps 3–5, Lab07.pdf) */
+div.entry {
+  background-color: #FFF8DC;
+}
+div.entryContent {
+  background-color: #F0F8FF;
+}
+h1 span {
+  color: #8B0000;
+  font-size: 1.5em;
+  display: block;
+}
+li {
+  display: inline;
+}
+div img {
+  display: block;
+}
