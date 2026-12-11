@@ -1,5 +1,14 @@
 body {
     font-size: 1.1em;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+@media (max-width: 650px) {
+    article {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
 }
 
 h1 {
