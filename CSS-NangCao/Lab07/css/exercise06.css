@@ -1,10 +1,19 @@
+body {
+    font-size: 1.1em;
+}
+
+h1 {
+    font-size: 1.5em;
+}
+
+p {
+    margin: 16px 0;
+}
+
 article {
-    background-color: #888;
-    color: #111;
-    padding: 12px;
-    width: 80%;
-    box-sizing: border-box;
-    margin: 0 auto;
+    background-color: #898989;
+    margin: 5px 100px;
+    padding: 5px 20px;
 }
 
 figure {
@@ -14,8 +23,4 @@ figure {
     width: 150px;
     margin: 10px;
     float: left;
-}
-
-figure img {
-    max-width: 100%;
 }
