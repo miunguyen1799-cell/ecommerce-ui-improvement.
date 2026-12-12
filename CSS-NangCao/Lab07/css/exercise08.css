@@ -1,1 +1,12 @@
-.floatbox{float:left;width:175px;height:130px;margin-right:16px;background:#e0c9f4;display:grid;place-items:center;border-radius:14px}.cleared{clear:both;background:#d4f5e3;padding:19px;border-radius:12px}
+figure {
+    border: 1pt solid #262626;
+    background-color: #c1c1c1;
+    padding: 5px;
+    width: 150px;
+    margin: 10px;
+    float: left;
+}
+
+.first {
+    clear: left;
+}
