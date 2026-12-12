@@ -24,3 +24,8 @@ figure {
     margin: 10px;
     float: left;
 }
+
+/* Đoạn cuối luôn nằm dưới ảnh float, đúng bố cục Figure 7.2. */
+article > p:last-child {
+    clear: both;
+}
