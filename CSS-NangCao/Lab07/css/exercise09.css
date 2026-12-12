@@ -9,12 +9,16 @@ article {
 }
 
 figure {
-    border: 1pt solid #262626;
+    border: 2px solid #262626;
     background-color: #c1c1c1;
     padding: 10px;
     width: 200px;
     margin: 10px;
     position: relative;
+}
+
+figure > img:first-child {
+    display: block;
 }
 
 figcaption {
@@ -27,10 +31,12 @@ figcaption {
     position: absolute;
     top: 130px;
     left: 10px;
+    z-index: 1;
 }
 
 .overlayed {
     position: absolute;
     top: 10px;
     left: 10px;
+    z-index: 2;
 }
