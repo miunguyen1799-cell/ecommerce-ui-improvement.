@@ -40,3 +40,6 @@ footer {
     padding: 0.5em;
     clear: both;
 }
+
+/* Exercise 7.13: show list, hide select on desktop. */
+body.exercise13 nav select { display: none; }
