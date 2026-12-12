@@ -1,1 +1,14 @@
-.menu{display:flex;gap:12px;padding:12px;background:#ead9f8;border-radius:13px}.menu a{padding:10px;background:white;border-radius:10px;text-decoration:none}@media(max-width:600px){.menu{flex-direction:column}}
+/* Exercise 7.13 continues Exercise 7.12 without modifying its files. */
+@media screen and (min-width: 481px) {
+    nav select { display: none; }
+}
+
+@media screen and (max-width: 480px) {
+    nav ul { display: none; }
+    nav select {
+        display: inline-block;
+        width: 90%;
+        font-size: 1em;
+        padding: 0.35em;
+    }
+}
