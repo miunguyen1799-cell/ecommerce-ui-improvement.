@@ -1,1 +1,5 @@
-.jumbotron{background:#ead8f7!important;border-radius:14px}.panel{margin-top:15px}
+/* Exercise 7.19 uses Bootstrap 3's native grid, navbar, panel,
+   jumbotron, thumbnail and button styling. */
+.destination-actions { white-space: normal; }
+.destination-actions .btn { margin-bottom: 4px; }
+.thumbnail img { width: 100%; height: auto; }
