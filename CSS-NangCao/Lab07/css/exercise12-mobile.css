@@ -41,3 +41,10 @@ footer {
     min-height: 3em;
     padding: 0.5em;
 }
+
+/* Exercise 7.13: show select, hide list on mobile. */
+body.exercise13 nav ul { display: none; }
+body.exercise13 nav select {
+    display: inline-block;
+    width: 90%;
+}
