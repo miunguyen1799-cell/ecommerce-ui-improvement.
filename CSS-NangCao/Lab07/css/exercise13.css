@@ -1,14 +1,1 @@
-/* Exercise 7.13 continues Exercise 7.12 without modifying its files. */
-@media screen and (min-width: 481px) {
-    nav select { display: none; }
-}
-
-@media screen and (max-width: 480px) {
-    nav ul { display: none; }
-    nav select {
-        display: inline-block;
-        width: 90%;
-        font-size: 1em;
-        padding: 0.35em;
-    }
-}
+/* Exercise 7.13 navigation rules are in exercise12-desktop.css and exercise12-mobile.css. */
