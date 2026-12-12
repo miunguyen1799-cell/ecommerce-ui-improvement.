@@ -3,7 +3,7 @@
 <head>
    <meta charset="utf-8">
    <title>Chapter 7 - Exercise 7.10</title>
-   <link rel="stylesheet" href="../css/exercise10.css?v=20261212-readable-text-v3" />
+   <link rel="stylesheet" href="../css/exercise10.css?v=20261212-description-v4" />
    <style>
       html, body, header, footer, aside, div, p, h1, h2, h3, li, ul {
          margin: 0; padding: 0;
@@ -29,6 +29,21 @@
          color: white; background-color: #2F4F4F;
          height: 3em; padding: 0.5em; clear: both;
       }
+         .exercise-description {
+         box-sizing: border-box;
+         max-width: 1000px;
+         margin: 24px auto;
+         padding: 20px 24px;
+         background: #f4f6f8;
+         border: 1px solid #ccd3da;
+         border-radius: 8px;
+         font-size: 15px;
+         line-height: 1.7;
+         color: #242a32;
+      }
+      .exercise-description h2 { font-size: 22px; margin: 0 0 10px; }
+      .exercise-description p { margin: 9px 0; }
+      .exercise-description code { font-family: Consolas, monospace; font-size: .95em; }
    </style>
 </head>
 <body>
@@ -62,5 +77,11 @@
 <footer>
    <p>footer navigation</p>
 </footer>
+<section class="exercise-description" aria-labelledby="exercise10-description-title">
+   <h2 id="exercise10-description-title">Mô tả thực hiện – Exercise 7.10: Two-Column Layout</h2>
+   <p>Ở bài tập này, em thực hành tạo bố cục trang web gồm hai cột bằng thuộc tính <code>float</code> trong CSS. Em mở file <code>lab07-exercise10.html</code> để xem cấu trúc trang, gồm phần tiêu đề, thanh điều hướng, nội dung chính và chân trang.</p>
+   <p>Tiếp theo, em chỉnh <code>div#main</code> với <code>padding: 0.5em</code> và <code>margin-left: 12em</code> nhằm tạo khoảng trống bên trái cho thanh điều hướng. Em định dạng <code>nav</code> có chữ màu trắng, nền xám <code>#A9A9A9</code>, <code>padding: 0.5em</code> và <code>width: 10em</code>.</p>
+   <p>Cuối cùng, em thêm <code>float: left</code> cho <code>nav</code> để thanh điều hướng nằm bên trái và phần nội dung chính nằm bên phải. Sau khi chạy thử, trang hiển thị bố cục hai cột theo yêu cầu của bài thực hành.</p>
+</section>
 </body>
 </html>
