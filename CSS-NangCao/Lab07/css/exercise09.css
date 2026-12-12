@@ -1,6 +1,11 @@
+body {
+    font-size: 1.1em;
+}
+
 article {
-    padding: 12px;
-    background-color: #999;
+    background-color: #898989;
+    margin: 5px 100px;
+    padding: 5px 20px;
 }
 
 figure {
