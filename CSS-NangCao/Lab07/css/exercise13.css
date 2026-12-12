@@ -1,1 +1,34 @@
-/* Exercise 7.13 navigation rules are in exercise12-desktop.css and exercise12-mobile.css. */
+/* Exercise 7.13 - Setting the Viewport */
+html, body, header, footer, div, p, h1, h2, h3, li, ul {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, sans-serif;
+}
+body { font-size: 15px; line-height: 1.5; }
+h1 { font-size: 1.5em; margin: 0.25em; }
+h2 { font-size: 1.25em; margin: 0.25em; }
+h3 { font-size: 1em; margin: 0.25em; }
+p { margin: 0.25em 0; }
+a:link, a:visited { color: #090388; }
+li { list-style-type: none; margin: 0.25em 0; }
+header { color: white; background-color: #262626; padding: 0.5em; }
+figure img { max-width: 100%; height: auto; }
+footer { color: white; background-color: #2F4F4F; padding: 0.5em; clear: both; }
+
+@media screen and (min-width: 481px) {
+    main { width: 90%; margin-left: auto; margin-right: auto; }
+    header, footer { min-height: 3em; }
+    nav { color: white; background-color: #A9A9A9; padding: 0.5em; width: 10em; float: left; }
+    div#main { padding: 0.5em; margin-left: 12em; }
+    nav select { display: none; }
+}
+
+@media screen and (max-width: 480px) {
+    main { width: 100%; margin-left: auto; margin-right: auto; }
+    header, footer { min-height: 3em; }
+    nav { color: white; background-color: #A9A9A9; padding: 0.5em; width: 100%; box-sizing: border-box; }
+    div#main { padding: 0.5em; margin-left: 0; }
+    figure { max-width: 100%; margin-left: 0; margin-right: 0; }
+    nav ul { display: none; }
+    nav select { display: inline-block; width: 90%; }
+}
