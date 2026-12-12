@@ -12,7 +12,10 @@ p {
 
 article {
     background-color: #898989;
-    margin: 5px 100px;
+    width: 600px;
+    max-width: calc(100% - 32px);
+    box-sizing: border-box;
+    margin: 5px auto;
     padding: 5px 20px;
 }
 
