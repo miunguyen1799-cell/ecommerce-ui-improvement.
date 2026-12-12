@@ -1,36 +1,44 @@
 body {
     font-size: 1.1em;
+    margin: 0;
+    background-color: #d3d3d3;
 }
 
 article {
-    background-color: #898989;
-    margin: 5px 100px;
-    padding: 5px 20px;
+    background-color: #d3d3d3;
+    min-height: 450px;
+    margin: 0;
+    padding: 20px 10px;
 }
 
 figure {
-    border: 1pt solid #262626;
-    background-color: #c1c1c1;
-    padding: 10px;
-    width: 200px;
-    margin: 10px;
+    width: 180px;
+    margin: 0 0 190px 48px;
+    padding: 0;
     position: relative;
 }
 
+figure > img:first-child {
+    display: block;
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+}
+
 figcaption {
-    width: 140px;
-    height: 20px;
-    padding: 5px;
-    background-color: black;
-    color: white;
-    opacity: 0.6;
-    position: absolute;
-    top: 130px;
-    left: 10px;
+    padding-top: 5px;
+    color: #000;
 }
 
 .overlayed {
     position: absolute;
-    top: 10px;
-    left: 10px;
+    right: 0;
+    top: 80px;
+    width: 100px;
+    height: 100px;
+    z-index: 2;
+}
+
+article p {
+    margin: 0;
 }
