@@ -1,8 +1,5 @@
 body {
     font-size: 1.1em;
-    width: 800px;
-    max-width: 100%;
-    margin: 0 auto;
 }
 
 h1 {
@@ -26,17 +23,4 @@ figure {
     width: 150px;
     margin: 10px;
     float: left;
-}
-
-/* Đoạn cuối luôn nằm dưới ảnh float, đúng bố cục Figure 7.2. */
-article > p:last-child {
-    clear: both;
-}
-
-/* Giữ bài đọc được trên điện thoại, không ép khung hẹp 200px. */
-@media (max-width: 700px) {
-    article {
-        margin-left: 12px;
-        margin-right: 12px;
-    }
 }
